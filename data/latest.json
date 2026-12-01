@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-27T14:30:37.591Z",
-  "generatedAtLocal": "2026/11/27 22:30",
-  "dateLabel": "2026-11-27",
+  "generatedAt": "2026-12-01T04:03:05.731Z",
+  "generatedAtLocal": "2026/12/01 12:03",
+  "dateLabel": "2026-12-01",
   "notificationTime": "21:30",
   "engineeringReminderTime": "18:00",
   "engineeringReminderWeekday": 5,
@@ -14783,124 +14783,184 @@
     }
   },
   "market": {
-    "asOfDate": "2026-11-27",
+    "asOfDate": "2026-12-01",
     "indices": [
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3606.49,
-        "change": 129.61,
-        "changePct": 3.73,
-        "volume": 634626966,
-        "turnover": 929777240000
+        "price": 3651.21,
+        "change": -23.28,
+        "changePct": -0.63,
+        "volume": 342464738,
+        "turnover": 567719470000
       },
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10814.02,
-        "change": 729.98,
-        "changePct": 7.24,
-        "volume": 761605757,
-        "turnover": 1070017210000
+        "price": 11021.22,
+        "change": -132.52,
+        "changePct": -1.19,
+        "volume": 433218209,
+        "turnover": 666728600000
       },
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2443.96,
-        "change": 254.14,
-        "changePct": 11.61,
-        "volume": 237230124,
-        "turnover": 544049680000
+        "price": 2484.04,
+        "change": -58.14,
+        "changePct": -2.29,
+        "volume": 132995065,
+        "turnover": 333962800000
       },
       {
         "code": "000688",
         "name": "科创50",
-        "price": 1346.25,
-        "change": 176.26,
-        "changePct": 15.07,
-        "volume": 14328750,
-        "turnover": 131589970000
+        "price": 1375.87,
+        "change": -46.13,
+        "changePct": -3.24,
+        "volume": 6555824,
+        "turnover": 69502300000
       },
       {
         "code": "000300",
         "name": "沪深300",
-        "price": 4063.06,
-        "change": 162.51,
-        "changePct": 4.17,
-        "volume": 256763815,
-        "turnover": 614337440000
+        "price": 4077.44,
+        "change": -36.88,
+        "changePct": -0.9,
+        "volume": 120957195,
+        "turnover": 312238460000
       },
       {
         "code": "000905",
         "name": "中证500",
-        "price": 6313.63,
-        "change": 450.29,
-        "changePct": 7.68,
-        "volume": 184064842,
-        "turnover": 332814830000
+        "price": 6510.48,
+        "change": -62.25,
+        "changePct": -0.95,
+        "volume": 100680947,
+        "turnover": 223454380000
       },
       {
         "code": "000852",
         "name": "中证1000",
-        "price": 5982.91,
-        "change": 451.07,
-        "changePct": 8.15,
-        "volume": 270328846,
-        "turnover": 365566240000
+        "price": 6196.03,
+        "change": -68.98,
+        "changePct": -1.1,
+        "volume": 149604986,
+        "turnover": 245506510000
       },
       {
         "code": "000016",
         "name": "上证50",
-        "price": 2834.68,
-        "change": 80.97,
-        "changePct": 2.94,
-        "volume": 63580880,
-        "turnover": 181659450000
+        "price": 2831.56,
+        "change": -19.35,
+        "changePct": -0.68,
+        "volume": 27613348,
+        "turnover": 83908190000
       },
       {
         "code": "899050",
         "name": "北证50",
-        "price": 851.79,
-        "change": 99.35,
-        "changePct": 13.2,
-        "volume": 9926376,
-        "turnover": 17778238600
+        "price": 867.37,
+        "change": -27.32,
+        "changePct": -3.05,
+        "volume": 6563052,
+        "turnover": 12332405000
       }
     ],
     "breadth": {
-      "advancing": 5099,
-      "declining": 182,
-      "flat": 15,
+      "advancing": 1428,
+      "declining": 3699,
+      "flat": 166,
       "available": true
     },
-    "turnover": 1999794450000,
-    "topSectors": [],
+    "turnover": 1234448070000,
+    "topSectors": [
+      {
+        "code": "BK1556",
+        "name": "教育运营及其他",
+        "changePct": 9.02,
+        "turnover": 460709579
+      },
+      {
+        "code": "BK1469",
+        "name": "涂料",
+        "changePct": 5.82,
+        "turnover": 80928734
+      },
+      {
+        "code": "BK1347",
+        "name": "纺织鞋类制造",
+        "changePct": 4.57,
+        "turnover": 168915793
+      },
+      {
+        "code": "BK1343",
+        "name": "物业管理",
+        "changePct": 3.67,
+        "turnover": 863450447
+      },
+      {
+        "code": "BK1500",
+        "name": "医美耗材",
+        "changePct": 3.4,
+        "turnover": 760672170
+      },
+      {
+        "code": "BK1045",
+        "name": "房地产服务",
+        "changePct": 3.26,
+        "turnover": 2048648157
+      },
+      {
+        "code": "BK1253",
+        "name": "医疗美容",
+        "changePct": 3.02,
+        "turnover": 841047741
+      },
+      {
+        "code": "BK1341",
+        "name": "房产租赁经纪",
+        "changePct": 2.47,
+        "turnover": 1152984064
+      },
+      {
+        "code": "BK1499",
+        "name": "医美服务",
+        "changePct": 2.45,
+        "turnover": 80375571
+      },
+      {
+        "code": "BK1466",
+        "name": "管材",
+        "changePct": 2.42,
+        "turnover": 332448530
+      },
+      {
+        "code": "BK1574",
+        "name": "油气开采Ⅲ",
+        "changePct": 1.91,
+        "turnover": 912051003
+      },
+      {
+        "code": "BK1276",
+        "name": "油气开采Ⅱ",
+        "changePct": 1.91,
+        "turnover": 912051003
+      }
+    ],
     "laggingSectors": [],
     "topStocks": [],
-    "sectorLeaders": {},
+    "sectorLeaders": {
+      "BK1556": [],
+      "BK1469": [],
+      "BK1347": [],
+      "BK1343": [],
+      "BK1500": [],
+      "BK1045": [],
+      "BK1253": [],
+      "BK1341": []
+    },
     "history": [
-      {
-        "date": "2026-10-19",
-        "open": 3694.12,
-        "close": 3730.92,
-        "high": 3743.8,
-        "low": 3692.29,
-        "volume": 417791248,
-        "amplitude": 0.86,
-        "amount": 687009728000,
-        "changePct": 0.3939423294262001
-      },
-      {
-        "date": "2026-10-20",
-        "open": 3718.44,
-        "close": 3735.37,
-        "high": 3740.07,
-        "low": 3702.44,
-        "volume": 408693062,
-        "amplitude": 0.84,
-        "amount": 699969753800,
-        "changePct": 0.11927353038927446
-      },
       {
         "date": "2026-10-21",
         "open": 3740.57,
@@ -15206,22 +15266,33 @@
         "low": 3467.41,
         "volume": 634626966,
         "amplitude": 1.3,
-        "amount": 929777240000,
-        "changePct": 3.73
+        "amount": 929777242099.9999,
+        "changePct": 3.727767423667183
+      },
+      {
+        "date": "2026-11-30",
+        "open": 3600.54,
+        "close": 3674.49,
+        "high": 3674.49,
+        "low": 3592.51,
+        "volume": 643970960,
+        "amplitude": 1.32,
+        "amount": 1094820262200,
+        "changePct": 1.8854897698316053
+      },
+      {
+        "date": "2026-12-01",
+        "open": 3644.2,
+        "close": 3651.21,
+        "high": 3667.18,
+        "low": 3640.41,
+        "volume": 342464738,
+        "amplitude": 0.7,
+        "amount": 567719470000,
+        "changePct": -0.63
       }
     ],
     "history90": [
-      {
-        "date": "2026-07-17",
-        "open": 3865.32,
-        "close": 3764.15,
-        "high": 3869.21,
-        "low": 3745.17,
-        "volume": 650450984,
-        "amplitude": 1.34,
-        "amount": 1246445452800,
-        "changePct": -2.617377086502537
-      },
       {
         "date": "2026-07-20",
         "open": 3791.66,
@@ -15231,7 +15302,7 @@
         "volume": 709234069,
         "amplitude": 1.47,
         "amount": 1294651895800,
-        "changePct": 0.8535791612980459
+        "changePct": 0.12184636808154625
       },
       {
         "date": "2026-07-21",
@@ -16198,8 +16269,30 @@
         "low": 3467.41,
         "volume": 634626966,
         "amplitude": 1.3,
-        "amount": 929777240000,
-        "changePct": 3.73
+        "amount": 929777242099.9999,
+        "changePct": 3.727767423667183
+      },
+      {
+        "date": "2026-11-30",
+        "open": 3600.54,
+        "close": 3674.49,
+        "high": 3674.49,
+        "low": 3592.51,
+        "volume": 643970960,
+        "amplitude": 1.32,
+        "amount": 1094820262200,
+        "changePct": 1.8854897698316053
+      },
+      {
+        "date": "2026-12-01",
+        "open": 3644.2,
+        "close": 3651.21,
+        "high": 3667.18,
+        "low": 3640.41,
+        "volume": 342464738,
+        "amplitude": 0.7,
+        "amount": 567719470000,
+        "changePct": -0.63
       }
     ],
     "sentiment": {
@@ -16217,121 +16310,121 @@
       "topBoards": []
     },
     "mainFlow": {
-      "date": "2026-11-27",
-      "mainNet": 44502065152,
-      "smallNet": -11925991424,
-      "mediumNet": -32576069632,
-      "largeNet": 4520960000,
-      "superLargeNet": 39981105152
+      "date": "2026-12-01",
+      "mainNet": -15045853184,
+      "smallNet": 11197665280,
+      "mediumNet": 3848187904,
+      "largeNet": -5724999680,
+      "superLargeNet": -9320853504
     },
     "news": [
       {
-        "id": "202611273942000034",
-        "title": "中信证券首席A股策略师裘翔：短期市场有望超跌反弹",
-        "digest": "【中信证券首席A股策略师裘翔：短期市场有望超跌反弹】中信证券首席A股策略师裘翔表示，近期受海外风险扰动，国内市场波动剧烈，本次会议在当前时点有望稳定市场信心，推动资本市场中长期稳健向上。展望后续，短期市场有望超跌反弹，科技板块前期回撤更多、…",
-        "time": "2026-11-27 21:58:00",
-        "url": "http://stock.eastmoney.com/a/202611273942000034.html",
+        "id": "202612013943933326",
+        "title": "午间涨跌停股分析：58只涨停股、9只跌停股，房地产板块走强，万科A、华远控股、新大正涨停",
+        "digest": "【午间涨跌停股分析：58只涨停股、9只跌停股，房地产板块走强，万科A、华远控股、新大正涨停】12月1日午间，A股半日下来共有58只涨停股、9只跌停股。房地产板块走强，万科A、华远控股、新大正涨停；合成生物概念表现活跃，蔚蓝生物、宁科生物涨停…",
+        "time": "2026-12-01 11:39:19",
+        "url": "http://finance.eastmoney.com/a/202612013943933326.html",
         "category": "市场资金"
       },
       {
-        "id": "202611273941899565",
-        "title": "中国太保：坚定看好资本市场平稳健康发展的广阔前景",
-        "digest": "【中国太保：坚定看好资本市场平稳健康发展的广阔前景】11月27日举行的国务院常务会议研究持续深化资本市场投融资综合改革工作。中国太保表示，国务院常务会议对资本市场投融资综合改革的部署，进一步明确了政策导向，有助于持续优化市场生态，夯实长期发…",
-        "time": "2026-11-27 20:27:00",
-        "url": "http://insurance.eastmoney.com/a/202611273941899565.html",
-        "category": "公司动态"
-      },
-      {
-        "id": "202611273941895645",
-        "title": "中国金融稳定报告（2026）：证监会将适时推广新模式浮动管理费率基金 提高权益类基金占比和公募基金持股市值占比",
-        "digest": "【中国金融稳定报告（2026）：证监会将适时推广新模式浮动管理费率基金，提高权益类基金占比和公募基金持股市值占比】中国人民银行发布了《中国金融稳定报告（2026）》。报告指出，中国证监会将持续深化公募基金改革。一是完善公募基金产品谱系，推出…",
-        "time": "2026-11-27 20:15:35",
-        "url": "http://finance.eastmoney.com/a/202611273941895645.html",
-        "category": "宏观政策"
-      },
-      {
-        "id": "202611273941896378",
-        "title": "后市怎么看？公募最新研判",
-        "digest": "【后市怎么看？公募最新研判】11月27日，A股行情强势反弹，三大指数集体收涨。创业板指、科创50单日涨幅分别高达11.61%、15.07%。结构上看，偏进攻的成长、小盘风格强势，大盘和防御风格相对落后。盘后，多家公募基金公司发表对市场的最新…",
-        "time": "2026-11-27 20:13:18",
-        "url": "http://stock.eastmoney.com/a/202611273941896378.html",
-        "category": "公司动态"
-      },
-      {
-        "id": "202611273941895557",
-        "title": "央行：促进票据市场、黄金市场规范健康发展",
-        "digest": "【央行：促进票据市场、黄金市场规范健康发展】中国人民银行发布《中国金融稳定报告（2026）》。《报告》提到，促进票据市场、黄金市场规范健康发展。优化票据市场基础设施服务，推动供应链票据扩大应用，做好《票据法》修订工作。加强黄金市场制度机制建…",
-        "time": "2026-11-27 20:12:48",
-        "url": "http://forex.eastmoney.com/a/202611273941895557.html",
-        "category": "公司动态"
-      },
-      {
-        "id": "202611273941894063",
-        "title": "央行：高质量建设债券市场“科技板” 支持更多民营科技型企业、民营股权投资机构发债融资",
-        "digest": "【央行：高质量建设债券市场“科技板” 支持更多民营科技型企业、民营股权投资机构发债融资】中国人民银行发布《中国金融稳定报告（2026）》。《报告》提到，持续增强债券市场功能和服务实体经济能力。高质量建设债券市场“科技板”，用好科技创新与民营…",
-        "time": "2026-11-27 20:12:19",
-        "url": "http://forex.eastmoney.com/a/202611273941894063.html",
+        "id": "202612013943932616",
+        "title": "ETF两市成交额3253.77亿 同比减少368.05亿",
+        "digest": "【ETF两市成交额3253.77亿 同比减少368.05亿】数据显示，截至午间收盘，ETF两市成交额报3253.77亿元，较昨日此时减少368.05亿元。",
+        "time": "2026-12-01 11:33:42",
+        "url": "http://stock.eastmoney.com/a/202612013943932616.html",
         "category": "市场资金"
       },
       {
-        "id": "202611273941893845",
-        "title": "央行：支持外汇基础设施将减免银行服务中小微企业汇率套保的交易和清算费用优惠政策再延长两年 降低中小微企业汇率避险成本",
-        "digest": "【央行：支持外汇基础设施将减免银行服务中小微企业汇率套保的交易和清算费用优惠政策再延长两年 降低中小微企业汇率避险成本】中国人民银行发布《中国金融稳定报告（2026）》。《报告》提到，提升外汇市场支持经济发展和国家战略的水平。支持金融机构推…",
-        "time": "2026-11-27 20:11:12",
-        "url": "http://finance.eastmoney.com/a/202611273941893845.html",
+        "id": "202612013943932579",
+        "title": "创业板指下跌2.29% 两市半日缩量超2400亿 房地产股活跃",
+        "digest": "【午盘播报】沪指下跌0.63%，报3651.21点；深成指下跌1.19%，报11021.22点；创业板指下跌2.29%，报2484.04点，两市半日合计成交12345亿。盘面上，房地产服务、医疗美容、MLCC、被动元件概念、房地产开发、ST…",
+        "time": "2026-12-01 11:30:37",
+        "url": "http://finance.eastmoney.com/a/202612013943932579.html",
+        "category": "市场资金"
+      },
+      {
+        "id": "202612013943932251",
+        "title": "瑞银：维持A股“具有吸引力”评级，维持H股“中性”的看法",
+        "digest": "【瑞银：维持A股“具有吸引力”评级，维持H股“中性”的看法】瑞银财富管理发表机构观点称，更强劲的盈利和利润率使中国A股市场更具优势。AI相关科技领域、出口龙头企业以及非银行金融机构，推动A股盈利预期上调。市场一致预测显示，2027年沪深30…",
+        "time": "2026-12-01 11:28:00",
+        "url": "http://hk.eastmoney.com/a/202612013943932251.html",
+        "category": "市场资金"
+      },
+      {
+        "id": "202612013943918084",
+        "title": "房地产板块拉升 万科A等多股涨停",
+        "digest": "房地产板块拉升，万科A等多股涨停，特发服务、滨江集团、我爱我家、金地集团等跟涨。",
+        "time": "2026-12-01 11:05:38",
+        "url": "http://stock.eastmoney.com/a/202612013943918084.html",
+        "category": "市场资金"
+      },
+      {
+        "id": "202612013943914962",
+        "title": "主力资金监控：新易盛净卖出超14亿",
+        "digest": "【主力资金监控：新易盛净卖出超14亿】数据显示，今日早盘主力资金净流入房地产、生物制品、美容护理等板块，净流出电子、半导体、通信等板块，其中电子板块净流出超69亿元。",
+        "time": "2026-12-01 10:58:57",
+        "url": "http://finance.eastmoney.com/a/202612013943914962.html",
+        "category": "市场资金"
+      },
+      {
+        "id": "202612013943912427",
+        "title": "光刻胶概念异动拉升 红宝丽直线涨停",
+        "digest": "光刻胶概念盘中异动拉升，红宝丽直线涨停，怡达股份、西陇科学、佳先股份、广信材料、国风新材等纷纷跟涨。",
+        "time": "2026-12-01 10:58:13",
+        "url": "http://stock.eastmoney.com/a/202612013943912427.html",
+        "category": "市场资金"
+      },
+      {
+        "id": "202612013943910972",
+        "title": "医保目录创新药数量创新高，创新药ETF华泰柏瑞涨超2.1%",
+        "digest": "【医保目录创新药数量创新高，创新药ETF华泰柏瑞涨超2.1%】今日市场整体走弱，40个板块中有43个下跌，平均跌幅0.73%，医药生物却逆势走强，成为少数飘红方向之一。截至今日09:35，创新药ETF华泰柏瑞（517120）强势上涨2.1%…",
+        "time": "2026-12-01 10:53:15",
+        "url": "http://finance.eastmoney.com/a/202612013943910972.html",
         "category": "公司动态"
       },
       {
-        "id": "202611273941893334",
-        "title": "央行：研究建立在特定情景下向非银机构提供流动性的机制性安排 发挥好两项支持资本市场的货币政策工具作用",
-        "digest": "【央行：研究建立在特定情景下向非银机构提供流动性的机制性安排 发挥好两项支持资本市场的货币政策工具作用】中国人民银行发布《中国金融稳定报告（2026）》。《报告》提到，切实增强资本市场内在稳定性。全方位加强资本市场监测预警，强化交易和信息披…",
-        "time": "2026-11-27 20:09:31",
-        "url": "http://finance.eastmoney.com/a/202611273941893334.html",
-        "category": "公司动态"
+        "id": "202612013943901989",
+        "title": "沪深两市成交额突破1万亿 较上一日此时缩量超1300亿",
+        "digest": "沪深两市成交额突破1万亿，较上一日此时缩量超1300亿，预计全天成交金额约2.2万亿。",
+        "time": "2026-12-01 10:40:54",
+        "url": "http://stock.eastmoney.com/a/202612013943901989.html",
+        "category": "市场资金"
       },
       {
-        "id": "202611273941885137",
-        "title": "中国人民银行发布《中国金融稳定报告（2026）》",
-        "digest": "【中国人民银行发布《中国金融稳定报告（2026）》】灵活高效运用多种货币政策工具，保持流动性充裕，保持社会融资条件相对宽松。坚持市场在汇率形成中的决定性作用，保持汇率弹性，加强预期引导，保持人民币汇率在合理均衡水平上的基本稳定。",
-        "time": "2026-11-27 20:03:51",
-        "url": "http://finance.eastmoney.com/a/202611273941885137.html",
-        "category": "宏观政策"
-      },
-      {
-        "id": "202611273941834892",
-        "title": "蓝佛安会见国际农业发展基金总裁拉里奥",
-        "digest": "【蓝佛安会见国际农业发展基金总裁拉里奥】财政部部长蓝佛安2026年11月26日在部内会见了国际农业发展基金总裁拉里奥，双方就中国与国际农业发展基金合作等问题交换了意见。财政部副部长廖岷陪同会见。",
-        "time": "2026-11-27 19:30:29",
-        "url": "http://finance.eastmoney.com/a/202611273941834892.html",
-        "category": "公司动态"
+        "id": "202612013943896936",
+        "title": "人形机器人概念局部回暖 光洋股份7天5板续创历史新高",
+        "digest": "人形机器人概念盘中局部回暖，光洋股份走出7天5板，续创历史新高，此前北特科技、征和工业走出3连板，模塑科技、福莱新材、肇民科技、申昊科技、北自科技冲高。",
+        "time": "2026-12-01 10:33:56",
+        "url": "http://finance.eastmoney.com/a/202612013943896936.html",
+        "category": "产业主题"
       }
     ],
     "technical": {
-      "ma5": 3529.4319999999993,
-      "ma20": 3605.013500000001,
-      "ma60": 3755.8621666666663,
+      "ma5": 3577.108,
+      "ma20": 3608.9920000000006,
+      "ma60": 3745.6491666666657,
       "high20": 3701.59,
       "low20": 3455.04,
-      "averageTurnover20": 759965743600,
-      "averageTurnover5": 741236172240,
+      "averageTurnover20": 760178312735,
+      "averageTurnover5": 771671833280,
       "aboveMa20": true,
       "aboveMa60": false
     },
     "style": {
-      "largeCap": 4.17,
-      "smallCap": 8.15,
-      "megaCap": 2.94,
-      "growth": 11.61,
-      "spread": -3.9800000000000004,
-      "label": "中小盘风格相对占优"
+      "largeCap": -0.9,
+      "smallCap": -1.1,
+      "megaCap": -0.68,
+      "growth": -2.29,
+      "spread": 0.20000000000000007,
+      "label": "风格均衡"
     },
-    "volumeRatio": 2.6314270963410302,
+    "volumeRatio": 1.6238927753130095,
     "watchPoints": [
-      "上证指数20日均线位于3605.01点，当前收盘在均线上方",
+      "上证指数20日均线位于3608.99点，当前收盘在均线上方",
       "近20个交易日低点3455.04点，可作为短期区间风险参考",
-      "沪深成交额为20日均值的2.63倍，明显放量",
-      "上涨家数占比96.6%，观察次日能否回到50%以上",
-      "沪深300相对中证1000强弱为-3.98个百分点"
+      "沪深成交额为20日均值的1.62倍，明显放量",
+      "上涨家数占比27.9%，观察次日能否回到50%以上",
+      "沪深300相对中证1000强弱为+0.20个百分点"
     ],
     "dataQuality": {
       "breadth": true,
@@ -16341,35 +16434,117 @@
       "mainFlow": true,
       "news": true
     },
-    "recap": "整体偏强。上证指数涨3.73%，深证成指涨7.24%，创业板指涨11.61%，科创50涨15.07%；全市场5099只上涨、182只下跌、15只平盘。涨跌停生态数据暂不可用，主力资金净流入445.0亿元。中小盘风格相对占优，沪深300与中证1000日涨幅差-3.98个百分点。行业数据暂不可用；上证指数收于20日均线上方。",
+    "recap": "整体偏弱。上证指数跌0.63%，深证成指跌1.19%，创业板指跌2.29%，科创50跌3.24%；全市场1428只上涨、3699只下跌、166只平盘。涨跌停生态数据暂不可用，主力资金净流出150.5亿元。风格均衡，沪深300与中证1000日涨幅差+0.20个百分点。领涨行业为教育运营及其他+9.02%、涂料+5.82%、纺织鞋类制造+4.57%；上证指数收于20日均线上方。",
     "sourceName": "腾讯证券 + 东方财富公开行情",
     "sourceUrl": "https://gu.qq.com/",
     "extensionErrors": [
-      "topSectors: HTTPError: HTTP Error 502: Bad Gateway",
       "laggingSectors: HTTPError: HTTP Error 502: Bad Gateway",
       "topStocks: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:教育运营及其他: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:涂料: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:纺织鞋类制造: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:物业管理: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:医美耗材: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:房地产服务: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:医疗美容: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:房产租赁经纪: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:医美服务: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:管材: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:油气开采Ⅲ: HTTPError: HTTP Error 502: Bad Gateway",
       "limitUp: AttributeError: 'NoneType' object has no attribute 'get'",
       "limitDown: AttributeError: 'NoneType' object has no attribute 'get'",
       "broken: AttributeError: 'NoneType' object has no attribute 'get'",
-      "yesterday: AttributeError: 'NoneType' object has no attribute 'get'"
+      "yesterday: AttributeError: 'NoneType' object has no attribute 'get'",
+      "板块成分 涂料: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1469%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 教育运营及其他: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1556%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 纺织鞋类制造: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1347%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 物业管理: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1343%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 房地产服务: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1045%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 医美耗材: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1500%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 医疗美容: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1253%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 房产租赁经纪: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1341%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa"
     ],
     "unavailable": false,
     "tradingPlan": {
-      "asOfDate": "2026-11-27",
-      "regime": "积极试错",
-      "positionGuide": "50%—70%",
-      "upRatio": 0.9628021148036254,
-      "indexAverage": 8.328333333333333,
-      "riskLevel": "中低",
-      "summary": "指数、广度和主线共振，可逐步提高仓位，但仍以龙头确认为前提。 近期主线延续性较好，保留原有确认条件并适度提高主线权重。",
-      "mainlines": [],
+      "asOfDate": "2026-12-01",
+      "regime": "防守优先",
+      "positionGuide": "10%—35%",
+      "upRatio": 0.269790289061024,
+      "indexAverage": -1.5583333333333333,
+      "riskLevel": "高",
+      "summary": "市场处于弱势放量阶段，先控制回撤，只做最强主线中的前排机会。 近期主线延续性较好，保留原有确认条件并适度提高主线权重。",
+      "mainlines": [
+        {
+          "name": "教育运营及其他",
+          "changePct": 9.02,
+          "mode": "观察",
+          "leaders": [],
+          "score": 9.02
+        },
+        {
+          "name": "涂料",
+          "changePct": 5.82,
+          "mode": "观察",
+          "leaders": [],
+          "score": 5.82
+        },
+        {
+          "name": "化纤纺织",
+          "changePct": 4.57,
+          "mode": "观察",
+          "leaders": [
+            {
+              "code": "000949",
+              "name": "新乡化纤",
+              "changePct": null,
+              "turnover": null,
+              "role": "关注龙头",
+              "entry": "不追高开超过5%；10:00后仍站稳分时均价、板块至少2只红盘，才考虑小仓试错。",
+              "invalidation": "跌破昨收、分时均价或板块转绿，放弃。"
+            },
+            {
+              "code": "000420",
+              "name": "吉林化纤",
+              "changePct": null,
+              "turnover": null,
+              "role": "关注前排",
+              "entry": "先等龙头维持强势，再看前排承接；不主动猜板、不接高开秒板。",
+              "invalidation": "龙头炸板或本股跌破分时均价，取消关注。"
+            },
+            {
+              "code": "300877",
+              "name": "金春股份",
+              "changePct": null,
+              "turnover": null,
+              "role": "关注前排",
+              "entry": "只做板块扩散后的低位补涨，不追连续加速，优先观察成交是否持续放大。",
+              "invalidation": "龙头转弱、板块红盘少于2只或本股跌破昨收，取消。"
+            }
+          ],
+          "score": 5.32
+        },
+        {
+          "name": "物业管理",
+          "changePct": 3.67,
+          "mode": "观察",
+          "leaders": [],
+          "score": 3.67
+        },
+        {
+          "name": "医美耗材",
+          "changePct": 3.4,
+          "mode": "观察",
+          "leaders": [],
+          "score": 3.4
+        }
+      ],
       "entryConditions": [
-        "上证指数不跌破今日低点 3467.41 点，且10:00后上涨家数回到2500只以上，才考虑小仓试错。",
+        "上证指数不跌破今日低点 3640.41 点，且10:00后上涨家数回到2500只以上，才考虑小仓试错。",
         "只在涨幅居前且成交额靠前的主线中选1—2只，高开超过5%的股票不追。",
         "板块内至少2只个股保持红盘，龙头站稳分时均价后再确认。"
       ],
       "invalidConditions": [
-        "上证指数跌破今日低点 3467.41 点并继续放量。",
+        "上证指数跌破今日低点 3640.41 点并继续放量。",
         "上涨家数少于1800只，下跌家数继续扩大到3500只以上。",
         "候选龙头上半场跌破昨收，且板块由红转绿。"
       ],
@@ -16383,10 +16558,10 @@
         "历史校验：用下一交易日结果验证方向与主线，并动态调整后续权重"
       ],
       "disclaimer": "仅按公开行情生成条件式复盘，不构成投资建议；盘中数据会变化。",
-      "positionAnchor": 3606.49,
+      "positionAnchor": 3651.21,
       "learningApplied": {
-        "samples": 20,
-        "planAccuracy": 0.5,
+        "samples": 21,
+        "planAccuracy": 0.47619047619047616,
         "mainlineHitRate": 0.7714285714285715,
         "mainlineSamples": 35,
         "sectorAdjustments": {
@@ -16400,6 +16575,23 @@
       }
     },
     "recommendationHistory": [
+      {
+        "recommendationDate": "2026-11-27",
+        "validationDate": "2026-12-01",
+        "recommendedRegime": "积极试错",
+        "positionGuide": "50%—70%",
+        "planCorrect": false,
+        "actualIndexAverage": -1.5583333333333333,
+        "actualUpRatio": 0.269790289061024,
+        "mainlineHitRate": null,
+        "mainlineResults": [],
+        "avoidedResults": [],
+        "score": 25,
+        "lessons": [
+          "市场方向与“积极试错”不一致，次日先降低仓位，不以盘前判断替代开盘确认。",
+          "次日板块匹配数据不足，本条建议仅验证市场方向，不据此大幅修改模型。"
+        ]
+      },
       {
         "recommendationDate": "2026-11-26",
         "validationDate": "2026-11-27",
@@ -17572,8 +17764,8 @@
       }
     ],
     "learningSummary": {
-      "samples": 20,
-      "planAccuracy": 0.5,
+      "samples": 21,
+      "planAccuracy": 0.47619047619047616,
       "mainlineHitRate": 0.7714285714285715,
       "mainlineSamples": 35,
       "sectorAdjustments": {
