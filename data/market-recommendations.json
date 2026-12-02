@@ -1,21 +1,75 @@
 {
-  "updatedAt": "2026-12-01T04:03:05.731Z",
+  "updatedAt": "2026-12-02T11:55:59.351Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 21,
-    "planAccuracy": 0.47619047619047616,
-    "mainlineHitRate": 0.7714285714285715,
-    "mainlineSamples": 35,
+    "samples": 22,
+    "planAccuracy": 0.45454545454545453,
+    "mainlineHitRate": 0.7368421052631579,
+    "mainlineSamples": 38,
     "sectorAdjustments": {
+      "教育运营及其他": -0.2,
       "其他数字媒体": 0.3,
       "院线": 0.19999999999999996,
       "视频媒体": 0.6,
-      "教育运营及其他": 0,
       "卫浴电器": 0.6
     },
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-01",
+      "validationDate": "2026-12-02",
+      "recommendedRegime": "防守优先",
+      "positionGuide": "10%—35%",
+      "planCorrect": false,
+      "actualIndexAverage": 0.785,
+      "actualUpRatio": 0.6679886685552407,
+      "mainlineHitRate": 0.3333333333333333,
+      "mainlineResults": [
+        {
+          "name": "教育运营及其他",
+          "matchedSector": "教育运营及其他",
+          "actualChangePct": -3.72,
+          "evaluated": true,
+          "hit": false
+        },
+        {
+          "name": "涂料",
+          "matchedSector": "涂料",
+          "actualChangePct": 4.61,
+          "evaluated": true,
+          "hit": true
+        },
+        {
+          "name": "化纤纺织",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "物业管理",
+          "matchedSector": "物业管理",
+          "actualChangePct": -1.44,
+          "evaluated": true,
+          "hit": false
+        },
+        {
+          "name": "医美耗材",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        }
+      ],
+      "avoidedResults": [],
+      "score": 17,
+      "lessons": [
+        "市场方向与“防守优先”不一致，次日先降低仓位，不以盘前判断替代开盘确认。",
+        "教育运营及其他、物业管理未延续，降低同方向主线的排序权重。",
+        "涂料获得次日承接，保留其板块强度与成交额要求。"
+      ]
+    },
     {
       "recommendationDate": "2026-11-27",
       "validationDate": "2026-12-01",
