@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T03:05:57.198Z",
-  "generatedAtLocal": "2026/12/08 11:05",
-  "dateLabel": "2026-12-08",
+  "generatedAt": "2026-12-09T00:14:09.281Z",
+  "generatedAtLocal": "2026/12/09 08:14",
+  "dateLabel": "2026-12-09",
   "notificationTime": "21:30",
   "engineeringReminderTime": "18:00",
   "engineeringReminderWeekday": 5,
@@ -15089,272 +15089,305 @@
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3620.62,
-        "change": 20,
-        "changePct": 0.56,
-        "volume": 255092844,
-        "turnover": 396263580000
+        "price": 3639.59,
+        "change": 38.97,
+        "changePct": 1.08,
+        "volume": 463646977,
+        "turnover": 743141960000
       },
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10743.57,
-        "change": 144.33,
-        "changePct": 1.36,
-        "volume": 327107796,
-        "turnover": 443102630000
+        "price": 10768.18,
+        "change": 168.94,
+        "changePct": 1.59,
+        "volume": 581076290,
+        "turnover": 814598760000
       },
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2332.4,
-        "change": 31.33,
-        "changePct": 1.36,
-        "volume": 84989039,
-        "turnover": 190662240000
+        "price": 2335.84,
+        "change": 34.77,
+        "changePct": 1.51,
+        "volume": 158804374,
+        "turnover": 361319230000
       },
       {
         "code": "000688",
         "name": "科创50",
-        "price": 1352.85,
-        "change": 24.48,
-        "changePct": 1.84,
-        "volume": 4832178,
-        "turnover": 51201270000
+        "price": 1366.16,
+        "change": 37.79,
+        "changePct": 2.84,
+        "volume": 9840840,
+        "turnover": 101786750000
       },
       {
         "code": "000300",
         "name": "沪深300",
-        "price": 4006.73,
-        "change": 12.62,
-        "changePct": 0.32,
-        "volume": 90763018,
-        "turnover": 204238130000
+        "price": 4013.84,
+        "change": 19.73,
+        "changePct": 0.49,
+        "volume": 174472626,
+        "turnover": 397348680000
       },
       {
         "code": "000905",
         "name": "中证500",
-        "price": 6488.99,
-        "change": 134.05,
-        "changePct": 2.11,
-        "volume": 83838226,
-        "turnover": 160949520000
+        "price": 6523.39,
+        "change": 168.45,
+        "changePct": 2.65,
+        "volume": 149700422,
+        "turnover": 298812630000
       },
       {
         "code": "000852",
         "name": "中证1000",
-        "price": 6134.24,
-        "change": 153.99,
-        "changePct": 2.57,
-        "volume": 116026689,
-        "turnover": 166320760000
+        "price": 6175.06,
+        "change": 194.81,
+        "changePct": 3.26,
+        "volume": 208977550,
+        "turnover": 307778920000
       },
       {
         "code": "000016",
         "name": "上证50",
-        "price": 2817.96,
-        "change": -4.12,
-        "changePct": -0.15,
-        "volume": 23335056,
-        "turnover": 61709720000
+        "price": 2820.38,
+        "change": -1.7,
+        "changePct": -0.06,
+        "volume": 43668114,
+        "turnover": 120475980000
       },
       {
         "code": "899050",
         "name": "北证50",
-        "price": 821.82,
-        "change": 26,
-        "changePct": 3.27,
-        "volume": 3475685,
-        "turnover": 6101150600.000001
+        "price": 825.7,
+        "change": 29.88,
+        "changePct": 3.75,
+        "volume": 6166161,
+        "turnover": 11005600900
       }
     ],
     "breadth": {
-      "advancing": 4804,
-      "declining": 445,
-      "flat": 49,
+      "advancing": 4950,
+      "declining": 312,
+      "flat": 36,
       "available": true
     },
-    "turnover": 839366210000,
+    "turnover": 1557740720000,
     "topSectors": [
       {
         "code": "BK1295",
         "name": "其他数字媒体",
-        "changePct": 7.54,
-        "turnover": 2433845511
+        "changePct": 7.99,
+        "turnover": 3726756502
+      },
+      {
+        "code": "BK1619",
+        "name": "其他金属新材料",
+        "changePct": 7.61,
+        "turnover": 5070721783
+      },
+      {
+        "code": "BK1565",
+        "name": "会展服务",
+        "changePct": 7.02,
+        "turnover": 396289484
+      },
+      {
+        "code": "BK1385",
+        "name": "航天装备Ⅲ",
+        "changePct": 6.96,
+        "turnover": 4890736140
+      },
+      {
+        "code": "BK1232",
+        "name": "航天装备Ⅱ",
+        "changePct": 6.96,
+        "turnover": 4890736140
       },
       {
         "code": "BK1617",
         "name": "黄金",
-        "changePct": 6.85,
-        "turnover": 9410477878
+        "changePct": 6.92,
+        "turnover": 13284062406
+      },
+      {
+        "code": "BK1514",
+        "name": "水产养殖",
+        "changePct": 6.83,
+        "turnover": 1884166668
+      },
+      {
+        "code": "BK1559",
+        "name": "餐饮",
+        "changePct": 6.69,
+        "turnover": 250776323
       },
       {
         "code": "BK0732",
         "name": "贵金属",
         "changePct": 6.61,
-        "turnover": 12356149758
-      },
-      {
-        "code": "BK1514",
-        "name": "水产养殖",
-        "changePct": 6.59,
-        "turnover": 1602712324
-      },
-      {
-        "code": "BK1619",
-        "name": "其他金属新材料",
-        "changePct": 6.3,
-        "turnover": 2964656446
-      },
-      {
-        "code": "BK1616",
-        "name": "白银",
-        "changePct": 5.79,
-        "turnover": 2945671879
+        "turnover": 17665274495
       },
       {
         "code": "BK1356",
         "name": "其他饰品",
-        "changePct": 5.65,
-        "turnover": 30099409
+        "changePct": 6.33,
+        "turnover": 35763384
       },
       {
-        "code": "BK1559",
-        "name": "餐饮",
-        "changePct": 5.56,
-        "turnover": 174459868
+        "code": "BK1408",
+        "name": "机器人",
+        "changePct": 6.26,
+        "turnover": 11256425609
       },
       {
-        "code": "BK1498",
-        "name": "品牌化妆品",
-        "changePct": 5.54,
-        "turnover": 1651122082
-      },
-      {
-        "code": "BK1355",
-        "name": "运动服装",
-        "changePct": 5.34,
-        "turnover": 303227318
-      },
-      {
-        "code": "BK1288",
-        "name": "金属新材料",
-        "changePct": 5.01,
-        "turnover": 4365786643
-      },
-      {
-        "code": "BK1600",
-        "name": "医疗研发外包",
-        "changePct": 4.96,
-        "turnover": 7904880591
+        "code": "BK1327",
+        "name": "分立器件",
+        "changePct": 6.23,
+        "turnover": 14711057353
       }
     ],
     "laggingSectors": [
       {
         "code": "BK1503",
         "name": "果蔬加工",
-        "changePct": -2.94,
-        "turnover": 137343903
+        "changePct": -2,
+        "turnover": 272620558
       },
       {
         "code": "BK1611",
         "name": "国有大型银行Ⅲ",
-        "changePct": -2.32,
-        "turnover": 8343886290
+        "changePct": -1.85,
+        "turnover": 14306927131
       },
       {
         "code": "BK1277",
         "name": "白酒Ⅱ",
-        "changePct": -1.04,
-        "turnover": 10616482107
+        "changePct": -0.63,
+        "turnover": 19275832768
       },
       {
         "code": "BK1575",
         "name": "白酒Ⅲ",
-        "changePct": -1.04,
-        "turnover": 10616482107
-      },
-      {
-        "code": "BK1347",
-        "name": "纺织鞋类制造",
-        "changePct": -0.95,
-        "turnover": 68133958
+        "changePct": -0.63,
+        "turnover": 19275832768
       },
       {
         "code": "BK1610",
         "name": "股份制银行Ⅲ",
-        "changePct": -0.54,
-        "turnover": 6367506499
+        "changePct": -0.53,
+        "turnover": 11023706699
       },
       {
         "code": "BK0475",
         "name": "银行Ⅱ",
-        "changePct": -0.53,
-        "turnover": 21091524978
+        "changePct": -0.25,
+        "turnover": 36524653331
       },
       {
         "code": "BK1283",
         "name": "银行",
-        "changePct": -0.53,
-        "turnover": 21091524978
+        "changePct": -0.25,
+        "turnover": 36524653331
+      },
+      {
+        "code": "BK1376",
+        "name": "核力发电",
+        "changePct": -0.21,
+        "turnover": 2452475883
+      },
+      {
+        "code": "BK1347",
+        "name": "纺织鞋类制造",
+        "changePct": -0.08,
+        "turnover": 133046191
       },
       {
         "code": "BK1587",
         "name": "电信运营商",
-        "changePct": -0.36,
-        "turnover": 1453507490
+        "changePct": -0.01,
+        "turnover": 2478157291
       },
       {
-        "code": "BK1458",
-        "name": "个护小家电",
-        "changePct": -0.29,
-        "turnover": 142029236
+        "code": "BK1612",
+        "name": "农商行Ⅲ",
+        "changePct": 0.18,
+        "turnover": 2779528636
       },
       {
         "code": "BK1609",
         "name": "城商行Ⅲ",
-        "changePct": -0.18,
-        "turnover": 4777288898
-      },
-      {
-        "code": "BK1290",
-        "name": "教育出版",
-        "changePct": -0.14,
-        "turnover": 958161275
+        "changePct": 0.21,
+        "turnover": 8414490864
       }
     ],
     "topStocks": [
       {
         "code": "301661",
         "name": "N猎奇",
-        "price": 480,
-        "changePct": 392.16,
-        "turnover": 2551002788.9,
-        "turnoverRate": 59.38,
-        "marketCap": 26400000000,
-        "mainNet": 677044992,
+        "price": 461,
+        "changePct": 372.68,
+        "turnover": 3554304550.42,
+        "turnoverRate": 82.42,
+        "marketCap": 25355000000,
+        "mainNet": 994377482,
         "industry": "专用设备"
+      },
+      {
+        "code": "300809",
+        "name": "华辰装备",
+        "price": 21.35,
+        "changePct": 20.01,
+        "turnover": 308762638.08,
+        "turnoverRate": 10.27,
+        "marketCap": 5413061920,
+        "mainNet": 73789758,
+        "industry": "通用设备"
       },
       {
         "code": "300991",
         "name": "创益通",
         "price": 25.37,
         "changePct": 20.01,
-        "turnover": 201703561.31,
-        "turnoverRate": 8.15,
+        "turnover": 208634645.31,
+        "turnoverRate": 8.41,
         "marketCap": 3653280000,
-        "mainNet": 61319365,
+        "mainNet": 67266093,
         "industry": "其他电子Ⅱ"
+      },
+      {
+        "code": "688787",
+        "name": "海天瑞声",
+        "price": 111.52,
+        "changePct": 20,
+        "turnover": 653539942,
+        "turnoverRate": 10.57,
+        "marketCap": 6727464074,
+        "mainNet": 136509968,
+        "industry": "IT服务Ⅱ"
+      },
+      {
+        "code": "688449",
+        "name": "联芸科技",
+        "price": 42,
+        "changePct": 20,
+        "turnover": 770834274,
+        "turnoverRate": 6.69,
+        "marketCap": 19320000000,
+        "mainNet": 155195340,
+        "industry": "半导体"
       },
       {
         "code": "300696",
         "name": "爱乐达",
         "price": 15.72,
         "changePct": 20,
-        "turnover": 245876080.35,
-        "turnoverRate": 5.98,
+        "turnover": 255973036.35,
+        "turnoverRate": 6.21,
         "marketCap": 4626222813,
-        "mainNet": 70318319,
+        "mainNet": 77233547,
         "industry": "航空装备Ⅱ"
       },
       {
@@ -15362,21 +15395,43 @@
         "name": "兆丰股份",
         "price": 68.46,
         "changePct": 20,
-        "turnover": 402131545.78,
-        "turnoverRate": 6.08,
+        "turnover": 410244055.78,
+        "turnoverRate": 6.19,
         "marketCap": 7000509017,
-        "mainNet": 69271265,
+        "mainNet": 72810647,
         "industry": "汽车零部件"
+      },
+      {
+        "code": "688669",
+        "name": "聚石化学",
+        "price": 35.18,
+        "changePct": 19.99,
+        "turnover": 264624027,
+        "turnoverRate": 6.74,
+        "marketCap": 4268506690,
+        "mainNet": 22288383,
+        "industry": "塑料"
+      },
+      {
+        "code": "301226",
+        "name": "祥明智能",
+        "price": 30.8,
+        "changePct": 19.98,
+        "turnover": 151620771.74,
+        "turnoverRate": 4.85,
+        "marketCap": 3351040000,
+        "mainNet": 24776654,
+        "industry": "电机Ⅱ"
       },
       {
         "code": "301062",
         "name": "上海艾录",
         "price": 7.03,
         "changePct": 19.97,
-        "turnover": 231507451.75,
-        "turnoverRate": 8.22,
+        "turnover": 238299134.75,
+        "turnoverRate": 8.44,
         "marketCap": 3046043779,
-        "mainNet": 60884568,
+        "mainNet": 65609431,
         "industry": "包装印刷"
       },
       {
@@ -15384,296 +15439,571 @@
         "name": "奥精医疗",
         "price": 6.98,
         "changePct": 19.93,
-        "turnover": 130769943,
-        "turnoverRate": 14.72,
+        "turnover": 135004179,
+        "turnoverRate": 15.16,
         "marketCap": 956319916,
-        "mainNet": 3726180,
+        "mainNet": 6910148,
         "industry": "医疗器械"
       },
       {
-        "code": "688787",
-        "name": "海天瑞声",
-        "price": 108.53,
-        "changePct": 16.79,
-        "turnover": 450974883,
-        "turnoverRate": 7.54,
-        "marketCap": 6547091785,
-        "mainNet": 58937167,
-        "industry": "IT服务Ⅱ"
-      },
-      {
-        "code": "301119",
-        "name": "正强股份",
-        "price": 26.64,
-        "changePct": 15.93,
-        "turnover": 126479847.82,
-        "turnoverRate": 4.27,
-        "marketCap": 3878784000,
-        "mainNet": 6835131,
-        "industry": "汽车零部件"
-      },
-      {
-        "code": "688636",
-        "name": "智明达",
-        "price": 26.47,
-        "changePct": 15.49,
-        "turnover": 729688280,
-        "turnoverRate": 16.57,
-        "marketCap": 4603302514,
-        "mainNet": 117395889,
-        "industry": "军工电子Ⅱ"
-      },
-      {
-        "code": "688535",
-        "name": "华海诚科",
-        "price": 107.99,
-        "changePct": 15.1,
-        "turnover": 1494755798,
-        "turnoverRate": 10.39,
-        "marketCap": 15591270610,
-        "mainNet": 5969069,
+        "code": "688286",
+        "name": "敏芯股份",
+        "price": 58.84,
+        "changePct": 18.39,
+        "turnover": 812150045,
+        "turnoverRate": 18.51,
+        "marketCap": 4608140565,
+        "mainNet": 111419887,
         "industry": "半导体"
       },
       {
-        "code": "688071",
-        "name": "华依科技",
-        "price": 35.64,
-        "changePct": 14.86,
-        "turnover": 238930344,
-        "turnoverRate": 8.6,
-        "marketCap": 3021905763,
-        "mainNet": 23068779,
-        "industry": "专用设备"
-      },
-      {
-        "code": "300963",
-        "name": "中洲特材",
-        "price": 11.21,
-        "changePct": 14.27,
-        "turnover": 422576352.71,
-        "turnoverRate": 11.67,
-        "marketCap": 5141354400,
-        "mainNet": 50631172,
-        "industry": "金属新材料"
-      },
-      {
-        "code": "300809",
-        "name": "华辰装备",
-        "price": 20.3,
-        "changePct": 14.11,
-        "turnover": 190056893.22,
-        "turnoverRate": 6.53,
-        "marketCap": 5146845760,
-        "mainNet": 23477679,
-        "industry": "通用设备"
-      },
-      {
-        "code": "300324",
-        "name": "旋极信息",
-        "price": 7.07,
-        "changePct": 13.85,
-        "turnover": 2388526329.26,
-        "turnoverRate": 21.32,
-        "marketCap": 12214065507,
-        "mainNet": 177055595,
-        "industry": "计算机设备"
-      },
-      {
-        "code": "300925",
-        "name": "法本信息",
-        "price": 16.94,
-        "changePct": 13.62,
-        "turnover": 613051416.47,
-        "turnoverRate": 11.11,
-        "marketCap": 7262329528,
-        "mainNet": 51040380,
-        "industry": "软件开发"
-      },
-      {
-        "code": "301252",
-        "name": "同星科技",
-        "price": 43.85,
-        "changePct": 13.34,
-        "turnover": 366395427.59,
-        "turnoverRate": 6.4,
-        "marketCap": 7420535544,
-        "mainNet": 12854061,
-        "industry": "家电零部件Ⅱ"
-      },
-      {
-        "code": "300892",
-        "name": "品渥食品",
-        "price": 21.37,
-        "changePct": 13.07,
-        "turnover": 284989753.95,
-        "turnoverRate": 20.11,
-        "marketCap": 2115710095,
-        "mainNet": 50414721,
-        "industry": "饮料乳品"
-      },
-      {
-        "code": "300741",
-        "name": "华宝股份",
-        "price": 22.06,
-        "changePct": 12.84,
-        "turnover": 839128029.81,
-        "turnoverRate": 6.34,
-        "marketCap": 13586312800,
-        "mainNet": -10159630,
-        "industry": "化学制品"
-      },
-      {
-        "code": "300855",
-        "name": "图南股份",
-        "price": 28.31,
-        "changePct": 12.3,
-        "turnover": 236613793.29,
-        "turnoverRate": 2.97,
-        "marketCap": 11197496765,
-        "mainNet": 22958739,
-        "industry": "金属新材料"
+        "code": "688290",
+        "name": "景业智能",
+        "price": 51.78,
+        "changePct": 18.38,
+        "turnover": 216789458,
+        "turnoverRate": 4.34,
+        "marketCap": 5291383391,
+        "mainNet": 26514357,
+        "industry": "自动化设备"
       },
       {
         "code": "688510",
         "name": "航亚科技",
-        "price": 17.82,
-        "changePct": 12.29,
-        "turnover": 110712857,
-        "turnoverRate": 2.48,
-        "marketCap": 4631820875,
-        "mainNet": 8392971,
+        "price": 18.62,
+        "changePct": 17.33,
+        "turnover": 245909086,
+        "turnoverRate": 5.3,
+        "marketCap": 4839758961,
+        "mainNet": 21810950,
         "industry": "航空装备Ⅱ"
-      },
-      {
-        "code": "688377",
-        "name": "迪威尔",
-        "price": 13.54,
-        "changePct": 12.27,
-        "turnover": 44004661,
-        "turnoverRate": 1.48,
-        "marketCap": 3162554955,
-        "mainNet": 1901193,
-        "industry": "专用设备"
-      },
-      {
-        "code": "300785",
-        "name": "值得买",
-        "price": 31.17,
-        "changePct": 12.2,
-        "turnover": 252330386.7,
-        "turnoverRate": 6.62,
-        "marketCap": 6198317924,
-        "mainNet": 33760132,
-        "industry": "数字媒体"
-      },
-      {
-        "code": "688480",
-        "name": "赛恩斯",
-        "price": 47.28,
-        "changePct": 12.01,
-        "turnover": 61740736,
-        "turnoverRate": 1.41,
-        "marketCap": 4590703561,
-        "mainNet": 6034062,
-        "industry": "环境治理"
-      },
-      {
-        "code": "688456",
-        "name": "有研粉材",
-        "price": 58.58,
-        "changePct": 11.9,
-        "turnover": 612536209,
-        "turnoverRate": 10.55,
-        "marketCap": 6072402800,
-        "mainNet": 30674303,
-        "industry": "金属新材料"
-      },
-      {
-        "code": "688796",
-        "name": "百奥赛图",
-        "price": 70.7,
-        "changePct": 11.67,
-        "turnover": 169451354,
-        "turnoverRate": 6.47,
-        "marketCap": 31595718294,
-        "mainNet": -1076755,
-        "industry": "医疗服务"
       },
       {
         "code": "300749",
         "name": "顶固集创",
-        "price": 20.09,
-        "changePct": 11.61,
-        "turnover": 137355348.92,
-        "turnoverRate": 5.15,
-        "marketCap": 4121853246,
-        "mainNet": 14195680,
+        "price": 21,
+        "changePct": 16.67,
+        "turnover": 242922331.32,
+        "turnoverRate": 8.74,
+        "marketCap": 4308557400,
+        "mainNet": 6476291,
         "industry": "家居用品"
       },
       {
-        "code": "688669",
-        "name": "聚石化学",
-        "price": 32.72,
-        "changePct": 11.6,
-        "turnover": 123697935,
-        "turnoverRate": 3.32,
-        "marketCap": 3970026688,
-        "mainNet": 3011999,
-        "industry": "塑料"
+        "code": "688636",
+        "name": "智明达",
+        "price": 26.63,
+        "changePct": 16.19,
+        "turnover": 947224966,
+        "turnoverRate": 21.32,
+        "marketCap": 4631127539,
+        "mainNet": 130004153,
+        "industry": "军工电子Ⅱ"
+      },
+      {
+        "code": "688456",
+        "name": "有研粉材",
+        "price": 60.39,
+        "changePct": 15.36,
+        "turnover": 984235764,
+        "turnoverRate": 16.57,
+        "marketCap": 6260027400,
+        "mainNet": 62150797,
+        "industry": "金属新材料"
+      },
+      {
+        "code": "300963",
+        "name": "中洲特材",
+        "price": 11.3,
+        "changePct": 15.19,
+        "turnover": 557006900.87,
+        "turnoverRate": 15.17,
+        "marketCap": 5182632000,
+        "mainNet": 63608978,
+        "industry": "金属新材料"
+      },
+      {
+        "code": "688071",
+        "name": "华依科技",
+        "price": 35.6,
+        "changePct": 14.73,
+        "turnover": 523196642,
+        "turnoverRate": 17.87,
+        "marketCap": 3018514174,
+        "mainNet": 47135710,
+        "industry": "专用设备"
+      },
+      {
+        "code": "301119",
+        "name": "正强股份",
+        "price": 26.29,
+        "changePct": 14.4,
+        "turnover": 193703993.67,
+        "turnoverRate": 6.43,
+        "marketCap": 3827824000,
+        "mainNet": 6023215,
+        "industry": "汽车零部件"
+      },
+      {
+        "code": "688322",
+        "name": "奥比中光-W",
+        "price": 108.28,
+        "changePct": 14.36,
+        "turnover": 1811487300,
+        "turnoverRate": 5.5,
+        "marketCap": 44709324381,
+        "mainNet": 161347206,
+        "industry": "光学光电子"
+      },
+      {
+        "code": "688693",
+        "name": "锴威特",
+        "price": 53.33,
+        "changePct": 14.2,
+        "turnover": 91148064,
+        "turnoverRate": 4.75,
+        "marketCap": 3929578973,
+        "mainNet": 8906763,
+        "industry": "半导体"
+      },
+      {
+        "code": "300900",
+        "name": "广联航空",
+        "price": 18.32,
+        "changePct": 13.72,
+        "turnover": 462956879.43,
+        "turnoverRate": 10.34,
+        "marketCap": 6003836519,
+        "mainNet": 19786613,
+        "industry": "航空装备Ⅱ"
+      },
+      {
+        "code": "300892",
+        "name": "品渥食品",
+        "price": 21.49,
+        "changePct": 13.7,
+        "turnover": 344605027.65,
+        "turnoverRate": 24.4,
+        "marketCap": 2127590545,
+        "mainNet": 51703501,
+        "industry": "饮料乳品"
+      },
+      {
+        "code": "688480",
+        "name": "赛恩斯",
+        "price": 47.9,
+        "changePct": 13.48,
+        "turnover": 106425014,
+        "turnoverRate": 2.38,
+        "marketCap": 4650903142,
+        "mainNet": 11740477,
+        "industry": "环境治理"
+      },
+      {
+        "code": "301575",
+        "name": "艾芬达",
+        "price": 30.25,
+        "changePct": 13.38,
+        "turnover": 521548766.55,
+        "turnoverRate": 25.05,
+        "marketCap": 3670474500,
+        "mainNet": 16133127,
+        "industry": "家居用品"
+      },
+      {
+        "code": "301252",
+        "name": "同星科技",
+        "price": 43.86,
+        "changePct": 13.36,
+        "turnover": 535171087.06,
+        "turnoverRate": 9.26,
+        "marketCap": 7422227798,
+        "mainNet": 14422616,
+        "industry": "家电零部件Ⅱ"
+      },
+      {
+        "code": "300808",
+        "name": "久量股份",
+        "price": 17.76,
+        "changePct": 13.27,
+        "turnover": 69563805,
+        "turnoverRate": 3.45,
+        "marketCap": 2841600000,
+        "mainNet": 225961,
+        "industry": "光学光电子"
+      },
+      {
+        "code": "300785",
+        "name": "值得买",
+        "price": 31.41,
+        "changePct": 13.07,
+        "turnover": 498488636.7,
+        "turnoverRate": 12.71,
+        "marketCap": 6246043183,
+        "mainNet": 46492208,
+        "industry": "数字媒体"
+      },
+      {
+        "code": "300554",
+        "name": "博达新能",
+        "price": 17.61,
+        "changePct": 13.03,
+        "turnover": 88535812,
+        "turnoverRate": 5.96,
+        "marketCap": 2395339971,
+        "mainNet": 2801709,
+        "industry": "通用设备"
+      },
+      {
+        "code": "688535",
+        "name": "华海诚科",
+        "price": 106,
+        "changePct": 12.98,
+        "turnover": 2098711790,
+        "turnoverRate": 14.42,
+        "marketCap": 15303960410,
+        "mainNet": 39691714,
+        "industry": "半导体"
+      },
+      {
+        "code": "300686",
+        "name": "智动力",
+        "price": 17.3,
+        "changePct": 12.92,
+        "turnover": 355798781.84,
+        "turnoverRate": 8.42,
+        "marketCap": 4508799006,
+        "mainNet": 14887416,
+        "industry": "消费电子"
+      },
+      {
+        "code": "300795",
+        "name": "米奥会展",
+        "price": 11.44,
+        "changePct": 12.71,
+        "turnover": 242949449.11,
+        "turnoverRate": 12.56,
+        "marketCap": 3419345873,
+        "mainNet": -20181229,
+        "industry": "专业服务"
+      },
+      {
+        "code": "688377",
+        "name": "迪威尔",
+        "price": 13.59,
+        "changePct": 12.69,
+        "turnover": 94570410,
+        "turnoverRate": 3.06,
+        "marketCap": 3174233519,
+        "mainNet": 1957832,
+        "industry": "专用设备"
+      },
+      {
+        "code": "300741",
+        "name": "华宝股份",
+        "price": 21.97,
+        "changePct": 12.38,
+        "turnover": 1036123092.31,
+        "turnoverRate": 7.8,
+        "marketCap": 13530883600,
+        "mainNet": 17965022,
+        "industry": "化学制品"
       },
       {
         "code": "688279",
         "name": "峰岹科技",
-        "price": 188.5,
-        "changePct": 10.65,
-        "turnover": 492420888,
-        "turnoverRate": 2.96,
-        "marketCap": 21699004080,
-        "mainNet": 53667328,
+        "price": 191.28,
+        "changePct": 12.29,
+        "turnover": 905079504,
+        "turnoverRate": 5.3,
+        "marketCap": 22019021222,
+        "mainNet": 78243315,
         "industry": "半导体"
       },
       {
-        "code": "688608",
-        "name": "恒玄科技",
-        "price": 121.12,
-        "changePct": 10.58,
-        "turnover": 603240061,
-        "turnoverRate": 2.21,
-        "marketCap": 28798295195,
-        "mainNet": 53205237,
+        "code": "688820",
+        "name": "盛合晶微",
+        "price": 156.89,
+        "changePct": 12.18,
+        "turnover": 5241807511,
+        "turnoverRate": 18.74,
+        "marketCap": 293237170911,
+        "mainNet": 495814592,
         "industry": "半导体"
       },
       {
-        "code": "301178",
-        "name": "天亿马",
-        "price": 40.4,
-        "changePct": 10.35,
-        "turnover": 303177589.78,
-        "turnoverRate": 11.15,
-        "marketCap": 3761412266,
-        "mainNet": 10768178,
+        "code": "688776",
+        "name": "国光电气",
+        "price": 41.18,
+        "changePct": 12.18,
+        "turnover": 240679924,
+        "turnoverRate": 5.63,
+        "marketCap": 4463229194,
+        "mainNet": 13887646,
+        "industry": "军工电子Ⅱ"
+      },
+      {
+        "code": "300096",
+        "name": "易联众",
+        "price": 8.45,
+        "changePct": 12.07,
+        "turnover": 158406172,
+        "turnoverRate": 4.46,
+        "marketCap": 3633500000,
+        "mainNet": 4334585,
         "industry": "IT服务Ⅱ"
+      },
+      {
+        "code": "688033",
+        "name": "*ST天宜",
+        "price": 3.58,
+        "changePct": 11.88,
+        "turnover": 34726467,
+        "turnoverRate": 1.8,
+        "marketCap": 2012670974,
+        "mainNet": 1881370,
+        "industry": "轨交设备Ⅱ"
+      },
+      {
+        "code": "688090",
+        "name": "瑞松科技",
+        "price": 54.8,
+        "changePct": 11.77,
+        "turnover": 387610016,
+        "turnoverRate": 4.65,
+        "marketCap": 8697991082,
+        "mainNet": -9853911,
+        "industry": "自动化设备"
+      },
+      {
+        "code": "300855",
+        "name": "图南股份",
+        "price": 28.17,
+        "changePct": 11.74,
+        "turnover": 415778573.09,
+        "turnoverRate": 5.17,
+        "marketCap": 11142122355,
+        "mainNet": 14148898,
+        "industry": "金属新材料"
+      },
+      {
+        "code": "688309",
+        "name": "恒誉科技",
+        "price": 48.83,
+        "changePct": 11.56,
+        "turnover": 124186775,
+        "turnoverRate": 3.37,
+        "marketCap": 3877163965,
+        "mainNet": 581808,
+        "industry": "环保设备Ⅱ"
+      },
+      {
+        "code": "300464",
+        "name": "星徽股份",
+        "price": 6.8,
+        "changePct": 11.48,
+        "turnover": 102001933,
+        "turnoverRate": 4.11,
+        "marketCap": 3177637708,
+        "mainNet": 2933695,
+        "industry": "互联网电商"
+      },
+      {
+        "code": "301398",
+        "name": "星源卓镁",
+        "price": 44.5,
+        "changePct": 11.42,
+        "turnover": 207077091.31,
+        "turnoverRate": 4.37,
+        "marketCap": 4984066483,
+        "mainNet": -474667,
+        "industry": "汽车零部件"
+      },
+      {
+        "code": "301528",
+        "name": "多浦乐",
+        "price": 56.4,
+        "changePct": 11.2,
+        "turnover": 123095092.63,
+        "turnoverRate": 4.96,
+        "marketCap": 5062182000,
+        "mainNet": 3714596,
+        "industry": "通用设备"
+      },
+      {
+        "code": "300984",
+        "name": "金沃股份",
+        "price": 42.6,
+        "changePct": 11.11,
+        "turnover": 881612835.4,
+        "turnoverRate": 15.03,
+        "marketCap": 8198483912,
+        "mainNet": 63329547,
+        "industry": "通用设备"
+      },
+      {
+        "code": "300606",
+        "name": "金太阳",
+        "price": 25.33,
+        "changePct": 10.9,
+        "turnover": 250936354,
+        "turnoverRate": 8.61,
+        "marketCap": 3504350433,
+        "mainNet": 2949750,
+        "industry": "通用设备"
+      },
+      {
+        "code": "301393",
+        "name": "昊帆生物",
+        "price": 56.3,
+        "changePct": 10.83,
+        "turnover": 257351931.3,
+        "turnoverRate": 10.8,
+        "marketCap": 6080400000,
+        "mainNet": 5121701,
+        "industry": "生物制品"
+      },
+      {
+        "code": "688231",
+        "name": "隆达股份",
+        "price": 17.74,
+        "changePct": 10.67,
+        "turnover": 120876676,
+        "turnoverRate": 2.2,
+        "marketCap": 5669336587,
+        "mainNet": 2884162,
+        "industry": "金属新材料"
+      },
+      {
+        "code": "688122",
+        "name": "西部超导",
+        "price": 47.04,
+        "changePct": 10.63,
+        "turnover": 1013901255,
+        "turnoverRate": 3.4,
+        "marketCap": 30560217939,
+        "mainNet": 117460090,
+        "industry": "航空装备Ⅱ"
+      },
+      {
+        "code": "301189",
+        "name": "奥尼电子",
+        "price": 46.46,
+        "changePct": 10.62,
+        "turnover": 336473891.99,
+        "turnoverRate": 4.76,
+        "marketCap": 7628384247,
+        "mainNet": 8475463,
+        "industry": "消费电子"
+      },
+      {
+        "code": "688656",
+        "name": "浩欧博",
+        "price": 125.97,
+        "changePct": 10.57,
+        "turnover": 183501921,
+        "turnoverRate": 2.38,
+        "marketCap": 8001440687,
+        "mainNet": 17891056,
+        "industry": "医疗器械"
+      },
+      {
+        "code": "688577",
+        "name": "浙海德曼",
+        "price": 39.89,
+        "changePct": 10.56,
+        "turnover": 149013277,
+        "turnoverRate": 2.52,
+        "marketCap": 6214527722,
+        "mainNet": -3353210,
+        "industry": "通用设备"
+      },
+      {
+        "code": "300007",
+        "name": "汉威科技",
+        "price": 39.59,
+        "changePct": 10.56,
+        "turnover": 1126570063.81,
+        "turnoverRate": 10.35,
+        "marketCap": 12963572056,
+        "mainNet": 94086070,
+        "industry": "通用设备"
+      },
+      {
+        "code": "301522",
+        "name": "上大股份",
+        "price": 17.1,
+        "changePct": 10.39,
+        "turnover": 181266800.96,
+        "turnoverRate": 3.94,
+        "marketCap": 6358920006,
+        "mainNet": 7769563,
+        "industry": "金属新材料"
+      },
+      {
+        "code": "301133",
+        "name": "金钟股份",
+        "price": 21.42,
+        "changePct": 10.3,
+        "turnover": 85907992.2,
+        "turnoverRate": 3.75,
+        "marketCap": 2601815086,
+        "mainNet": -1037245,
+        "industry": "汽车零部件"
+      },
+      {
+        "code": "301232",
+        "name": "飞沃科技",
+        "price": 52,
+        "changePct": 10.29,
+        "turnover": 336930612.98,
+        "turnoverRate": 10.74,
+        "marketCap": 5481243300,
+        "mainNet": 8740669,
+        "industry": "风电设备"
+      },
+      {
+        "code": "688239",
+        "name": "航宇科技",
+        "price": 37.46,
+        "changePct": 10.18,
+        "turnover": 362315694,
+        "turnoverRate": 5.21,
+        "marketCap": 7151595436,
+        "mainNet": -5422506,
+        "industry": "航空装备Ⅱ"
       },
       {
         "code": "002692",
         "name": "远程股份",
         "price": 3.69,
         "changePct": 10.15,
-        "turnover": 24152945,
-        "turnoverRate": 0.91,
+        "turnover": 26350340,
+        "turnoverRate": 1,
         "marketCap": 2649958740,
-        "mainNet": 12775028,
+        "mainNet": 14460620,
         "industry": "电网设备"
+      },
+      {
+        "code": "000573",
+        "name": "粤宏远Ａ",
+        "price": 4.14,
+        "changePct": 10.11,
+        "turnover": 143852101.82,
+        "turnoverRate": 5.7,
+        "marketCap": 2642481701,
+        "mainNet": 22418576,
+        "industry": "房地产开发"
       },
       {
         "code": "000525",
         "name": "红太阳",
         "price": 5.67,
         "changePct": 10.1,
-        "turnover": 730496142.16,
-        "turnoverRate": 11.88,
+        "turnover": 760938876.79,
+        "turnoverRate": 12.36,
         "marketCap": 7387662094,
-        "mainNet": 171025854,
+        "mainNet": 192818990,
         "industry": "农化制品"
       },
       {
@@ -15681,10 +16011,10 @@
         "name": "欧菲光",
         "price": 5.78,
         "changePct": 10.1,
-        "turnover": 723787981.81,
-        "turnoverRate": 3.91,
+        "turnover": 770794987.81,
+        "turnoverRate": 4.16,
         "marketCap": 20133989726,
-        "mainNet": 254924121,
+        "mainNet": 293742601,
         "industry": "光学光电子"
       },
       {
@@ -15692,32 +16022,54 @@
         "name": "鑫科材料",
         "price": 2.84,
         "changePct": 10.08,
-        "turnover": 99204869,
-        "turnoverRate": 1.93,
+        "turnover": 106727865,
+        "turnoverRate": 2.08,
         "marketCap": 5129457352,
-        "mainNet": 56693074,
+        "mainNet": 56337460,
         "industry": "金属新材料"
+      },
+      {
+        "code": "002542",
+        "name": "*ST中岩",
+        "price": 1.42,
+        "changePct": 10.08,
+        "turnover": 81534494,
+        "turnoverRate": 3.3,
+        "marketCap": 2564685768,
+        "mainNet": 5263327,
+        "industry": "专业工程"
       },
       {
         "code": "002069",
         "name": "獐子岛",
         "price": 4.26,
         "changePct": 10.08,
-        "turnover": 290552462.04,
-        "turnoverRate": 10.24,
+        "turnover": 313658915.04,
+        "turnoverRate": 11,
         "marketCap": 3029337946,
-        "mainNet": 45972313,
+        "mainNet": 62497918,
         "industry": "渔业"
+      },
+      {
+        "code": "603828",
+        "name": "*ST利达",
+        "price": 4.59,
+        "changePct": 10.07,
+        "turnover": 26471648,
+        "turnoverRate": 0.99,
+        "marketCap": 2735457125,
+        "mainNet": 3033266,
+        "industry": "装修装饰Ⅱ"
       },
       {
         "code": "600467",
         "name": "好当家",
         "price": 3.28,
         "changePct": 10.07,
-        "turnover": 956982471,
-        "turnoverRate": 20.36,
+        "turnover": 978472375,
+        "turnoverRate": 20.8,
         "marketCap": 4792061317,
-        "mainNet": 347960625,
+        "mainNet": 361823873,
         "industry": "渔业"
       },
       {
@@ -15725,10 +16077,10 @@
         "name": "哈药股份",
         "price": 5.14,
         "changePct": 10.06,
-        "turnover": 1618521188,
-        "turnoverRate": 12.92,
+        "turnover": 1838022989,
+        "turnoverRate": 14.61,
         "marketCap": 12945140763,
-        "mainNet": 371122669,
+        "mainNet": 473700841,
         "industry": "化学制药"
       },
       {
@@ -15736,21 +16088,43 @@
         "name": "中央商场",
         "price": 3.5,
         "changePct": 10.06,
-        "turnover": 197303500,
-        "turnoverRate": 5.01,
+        "turnover": 207188200,
+        "turnoverRate": 5.26,
         "marketCap": 3949171758,
-        "mainNet": 96864534,
+        "mainNet": 102489734,
         "industry": "一般零售"
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "price": 9.19,
+        "changePct": 10.06,
+        "turnover": 302756804.79,
+        "turnoverRate": 6.05,
+        "marketCap": 5169219983,
+        "mainNet": 67444652,
+        "industry": "消费电子"
+      },
+      {
+        "code": "000788",
+        "name": "北大医药",
+        "price": 5.69,
+        "changePct": 10.06,
+        "turnover": 264425674.37,
+        "turnoverRate": 8.08,
+        "marketCap": 3391168448,
+        "mainNet": 51092360,
+        "industry": "化学制药"
       },
       {
         "code": "000017",
         "name": "深中华A",
         "price": 5.69,
         "changePct": 10.06,
-        "turnover": 143277933,
-        "turnoverRate": 5.98,
+        "turnover": 151630853,
+        "turnoverRate": 6.32,
         "marketCap": 3921462269,
-        "mainNet": 43313267,
+        "mainNet": 49754916,
         "industry": "饰品"
       },
       {
@@ -15758,10 +16132,10 @@
         "name": "黑牡丹",
         "price": 8.21,
         "changePct": 10.05,
-        "turnover": 128306928,
-        "turnoverRate": 1.57,
+        "turnover": 137506947,
+        "turnoverRate": 1.68,
         "marketCap": 8472929002,
-        "mainNet": 38027024,
+        "mainNet": 41597553,
         "industry": "房地产开发"
       },
       {
@@ -15769,32 +16143,54 @@
         "name": "西昌电力",
         "price": 11.06,
         "changePct": 10.05,
-        "turnover": 238550215,
-        "turnoverRate": 6.07,
+        "turnover": 546799296,
+        "turnoverRate": 13.86,
         "marketCap": 4032116550,
-        "mainNet": 84353463,
+        "mainNet": 132418853,
         "industry": "电力"
+      },
+      {
+        "code": "002208",
+        "name": "合肥城建",
+        "price": 7.67,
+        "changePct": 10.04,
+        "turnover": 354205700.68,
+        "turnoverRate": 5.98,
+        "marketCap": 6161248827,
+        "mainNet": 68191322,
+        "industry": "房地产开发"
       },
       {
         "code": "603316",
         "name": "诚邦股份",
         "price": 10.3,
         "changePct": 10.04,
-        "turnover": 39110542,
-        "turnoverRate": 1.46,
+        "turnover": 41012952,
+        "turnoverRate": 1.53,
         "marketCap": 2864255662,
-        "mainNet": 23394473,
+        "mainNet": 25296883,
         "industry": "半导体"
+      },
+      {
+        "code": "002849",
+        "name": "威星智能",
+        "price": 14.36,
+        "changePct": 10.04,
+        "turnover": 104769130.9,
+        "turnoverRate": 3.46,
+        "marketCap": 3168304470,
+        "mainNet": 17272730,
+        "industry": "通用设备"
       },
       {
         "code": "000716",
         "name": "黑芝麻",
         "price": 6.03,
         "changePct": 10.04,
-        "turnover": 430234480.87,
-        "turnoverRate": 9.8,
+        "turnover": 447530727.85,
+        "turnoverRate": 10.19,
         "marketCap": 4520130512,
-        "mainNet": 192788648,
+        "mainNet": 203354210,
         "industry": "休闲食品"
       },
       {
@@ -15802,21 +16198,54 @@
         "name": "上海九百",
         "price": 9.32,
         "changePct": 10.04,
-        "turnover": 419966011,
-        "turnoverRate": 11.74,
+        "turnover": 443031157,
+        "turnoverRate": 12.35,
         "marketCap": 3736220063,
-        "mainNet": 57727358,
+        "mainNet": 75569575,
         "industry": "一般零售"
+      },
+      {
+        "code": "301395",
+        "name": "仁信新材",
+        "price": 25.77,
+        "changePct": 10.03,
+        "turnover": 377330707.59,
+        "turnoverRate": 11.81,
+        "marketCap": 6258255787,
+        "mainNet": -63302,
+        "industry": "塑料"
+      },
+      {
+        "code": "002811",
+        "name": "郑中设计",
+        "price": 13.38,
+        "changePct": 10.03,
+        "turnover": 262533581,
+        "turnoverRate": 7.28,
+        "marketCap": 4120638667,
+        "mainNet": 40585116,
+        "industry": "装修装饰Ⅱ"
+      },
+      {
+        "code": "002696",
+        "name": "百洋股份",
+        "price": 6.91,
+        "changePct": 10.03,
+        "turnover": 362772972.6,
+        "turnoverRate": 16.35,
+        "marketCap": 2389161743,
+        "mainNet": 39187118,
+        "industry": "饲料"
       },
       {
         "code": "002467",
         "name": "二六三",
         "price": 4.61,
         "changePct": 10.02,
-        "turnover": 216778699.48,
-        "turnoverRate": 3.48,
+        "turnover": 248008222.48,
+        "turnoverRate": 3.97,
         "marketCap": 6386564335,
-        "mainNet": 103178118,
+        "mainNet": 118165228,
         "industry": "通信服务"
       },
       {
@@ -15824,10 +16253,10 @@
         "name": "圣龙股份",
         "price": 14.16,
         "changePct": 10.02,
-        "turnover": 125437219,
-        "turnoverRate": 3.87,
+        "turnover": 136654771,
+        "turnoverRate": 4.21,
         "marketCap": 3347592235,
-        "mainNet": 38012519,
+        "mainNet": 44969327,
         "industry": "汽车零部件"
       },
       {
@@ -15835,43 +16264,109 @@
         "name": "百傲化学",
         "price": 10.32,
         "changePct": 10.02,
-        "turnover": 283950810,
-        "turnoverRate": 4.01,
+        "turnover": 299852692,
+        "turnoverRate": 4.23,
         "marketCap": 7288228109,
-        "mainNet": 53181898,
+        "mainNet": 65366516,
         "industry": "农化制品"
+      },
+      {
+        "code": "603396",
+        "name": "金辰股份",
+        "price": 26.13,
+        "changePct": 10.02,
+        "turnover": 200084983,
+        "turnoverRate": 5.76,
+        "marketCap": 3619723000,
+        "mainNet": 44768124,
+        "industry": "光伏设备"
       },
       {
         "code": "603038",
         "name": "华立股份",
         "price": 15.81,
         "changePct": 10.02,
-        "turnover": 589822881,
-        "turnoverRate": 14.06,
+        "turnover": 600159933,
+        "turnoverRate": 14.3,
         "marketCap": 4247785046,
-        "mainNet": -82282409,
+        "mainNet": -75606952,
         "industry": "装修建材"
+      },
+      {
+        "code": "002531",
+        "name": "天顺风能",
+        "price": 5.6,
+        "changePct": 10.02,
+        "turnover": 577657169.73,
+        "turnoverRate": 5.96,
+        "marketCap": 10062520485,
+        "mainNet": 107950274,
+        "industry": "风电设备"
+      },
+      {
+        "code": "603270",
+        "name": "金帝股份",
+        "price": 29.32,
+        "changePct": 10.02,
+        "turnover": 283147517,
+        "turnoverRate": 9.78,
+        "marketCap": 6424207476,
+        "mainNet": 29013778,
+        "industry": "通用设备"
+      },
+      {
+        "code": "600879",
+        "name": "航天电子",
+        "price": 12.19,
+        "changePct": 10.02,
+        "turnover": 1555947713,
+        "turnoverRate": 4.02,
+        "marketCap": 40218458881,
+        "mainNet": 273239922,
+        "industry": "航天装备Ⅱ"
       },
       {
         "code": "603011",
         "name": "合锻智能",
         "price": 18.34,
         "changePct": 10.02,
-        "turnover": 653612777,
-        "turnoverRate": 7.5,
+        "turnover": 702079895,
+        "turnoverRate": 8.03,
         "marketCap": 9067560775,
-        "mainNet": 158415010,
+        "mainNet": 192992970,
         "industry": "专用设备"
+      },
+      {
+        "code": "600460",
+        "name": "士兰微",
+        "price": 24.49,
+        "changePct": 10.02,
+        "turnover": 1002683723,
+        "turnoverRate": 2.58,
+        "marketCap": 40753119484,
+        "mainNet": 294440921,
+        "industry": "半导体"
+      },
+      {
+        "code": "002819",
+        "name": "东方中科",
+        "price": 21.53,
+        "changePct": 10.02,
+        "turnover": 258309992.58,
+        "turnoverRate": 5.31,
+        "marketCap": 6417384663,
+        "mainNet": 57922483,
+        "industry": "通用设备"
       },
       {
         "code": "600592",
         "name": "龙溪股份",
         "price": 14.5,
         "changePct": 10.02,
-        "turnover": 147306615,
-        "turnoverRate": 2.65,
+        "turnover": 173933153,
+        "turnoverRate": 3.11,
         "marketCap": 5793526780,
-        "mainNet": 38841756,
+        "mainNet": 58418395,
         "industry": "通用设备"
       },
       {
@@ -15879,10 +16374,10 @@
         "name": "博通集成",
         "price": 32.52,
         "changePct": 10.01,
-        "turnover": 151743424,
-        "turnoverRate": 3.25,
+        "turnover": 204464848,
+        "turnoverRate": 4.31,
         "marketCap": 4936123614,
-        "mainNet": 26770895,
+        "mainNet": 52708847,
         "industry": "半导体"
       },
       {
@@ -15890,10 +16385,10 @@
         "name": "襄阳轴承",
         "price": 17.47,
         "changePct": 10.01,
-        "turnover": 1168055481.37,
-        "turnoverRate": 15.16,
+        "turnover": 1262322657.99,
+        "turnoverRate": 16.33,
         "marketCap": 8029418094,
-        "mainNet": 141841814,
+        "mainNet": 213660037,
         "industry": "汽车零部件"
       },
       {
@@ -15901,10 +16396,10 @@
         "name": "瑞斯康达",
         "price": 9.01,
         "changePct": 10.01,
-        "turnover": 165455241,
-        "turnoverRate": 4.45,
+        "turnover": 171864955,
+        "turnoverRate": 4.61,
         "marketCap": 3828200849,
-        "mainNet": 70781816,
+        "mainNet": 76686970,
         "industry": "通信设备"
       },
       {
@@ -15912,664 +16407,428 @@
         "name": "奥康国际",
         "price": 9.34,
         "changePct": 10.01,
-        "turnover": 151732973,
-        "turnoverRate": 4.17,
+        "turnover": 155817355,
+        "turnoverRate": 4.28,
         "marketCap": 3745153200,
-        "mainNet": 30437352,
+        "mainNet": 32692962,
         "industry": "服装家纺"
       },
       {
-        "code": "000586",
-        "name": "汇源通信",
-        "price": 9.56,
+        "code": "002955",
+        "name": "鸿合科技",
+        "price": 30.55,
         "changePct": 10.01,
-        "turnover": 37191053,
-        "turnoverRate": 2.09,
-        "marketCap": 1849286400,
-        "mainNet": 9700877,
-        "industry": "通信设备"
-      },
-      {
-        "code": "002338",
-        "name": "奥普光电",
-        "price": 40.77,
-        "changePct": 10.01,
-        "turnover": 309613828,
-        "turnoverRate": 3.29,
-        "marketCap": 9784800000,
-        "mainNet": 88469810,
-        "industry": "军工电子Ⅱ"
-      },
-      {
-        "code": "001337",
-        "name": "四川黄金",
-        "price": 37.37,
-        "changePct": 10.01,
-        "turnover": 519720225.63,
-        "turnoverRate": 3.43,
-        "marketCap": 15695400000,
-        "mainNet": 99722103,
-        "industry": "贵金属"
-      },
-      {
-        "code": "603051",
-        "name": "鹿山新材",
-        "price": 26.82,
-        "changePct": 10.01,
-        "turnover": 322843557,
-        "turnoverRate": 7.77,
-        "marketCap": 4375224271,
-        "mainNet": 50944769,
-        "industry": "化学制品"
-      },
-      {
-        "code": "605179",
-        "name": "一鸣食品",
-        "price": 19.68,
-        "changePct": 10.01,
-        "turnover": 410588377,
-        "turnoverRate": 5.31,
-        "marketCap": 7891680000,
-        "mainNet": 124477315,
-        "industry": "饮料乳品"
-      },
-      {
-        "code": "000526",
-        "name": "学大教育",
-        "price": 32.33,
-        "changePct": 10,
-        "turnover": 170428861.91,
-        "turnoverRate": 4.47,
-        "marketCap": 3930552371,
-        "mainNet": 24592778,
-        "industry": "教育"
-      },
-      {
-        "code": "603893",
-        "name": "瑞芯微",
-        "price": 243.06,
-        "changePct": 10,
-        "turnover": 3366728023,
-        "turnoverRate": 3.46,
-        "marketCap": 102910814055,
-        "mainNet": 523417872,
-        "industry": "半导体"
-      },
-      {
-        "code": "605122",
-        "name": "四方新材",
-        "price": 11.44,
-        "changePct": 10,
-        "turnover": 78920654,
-        "turnoverRate": 4.17,
-        "marketCap": 1971729760,
-        "mainNet": 8523048,
-        "industry": "水泥"
-      },
-      {
-        "code": "603663",
-        "name": "三祥新材",
-        "price": 29.59,
-        "changePct": 10,
-        "turnover": 444066909,
-        "turnoverRate": 2.62,
-        "marketCap": 17563740058,
-        "mainNet": 82218170,
-        "industry": "化学原料"
-      },
-      {
-        "code": "603466",
-        "name": "风语筑",
-        "price": 15.95,
-        "changePct": 10,
-        "turnover": 1231922662,
-        "turnoverRate": 13.48,
-        "marketCap": 9487569826,
-        "mainNet": 227480840,
-        "industry": "数字媒体"
-      },
-      {
-        "code": "603169",
-        "name": "兰石重装",
-        "price": 6.05,
-        "changePct": 10,
-        "turnover": 405388907,
-        "turnoverRate": 5.39,
-        "marketCap": 7903065378,
-        "mainNet": 107284910,
-        "industry": "专用设备"
-      },
-      {
-        "code": "603036",
-        "name": "如通股份",
-        "price": 15.07,
-        "changePct": 10,
-        "turnover": 129961767,
-        "turnoverRate": 4.28,
-        "marketCap": 3104510797,
-        "mainNet": 23826477,
-        "industry": "专用设备"
-      },
-      {
-        "code": "603009",
-        "name": "北特科技",
-        "price": 67.65,
-        "changePct": 10,
-        "turnover": 1036569391,
-        "turnoverRate": 4.64,
-        "marketCap": 23433270985,
-        "mainNet": 28618569,
-        "industry": "汽车零部件"
-      },
-      {
-        "code": "600418",
-        "name": "江淮汽车",
-        "price": 19.14,
-        "changePct": 10,
-        "turnover": 1899362391,
-        "turnoverRate": 4.64,
-        "marketCap": 43144970652,
-        "mainNet": 462158642,
-        "industry": "商用车"
-      },
-      {
-        "code": "002843",
-        "name": "泰嘉股份",
-        "price": 16.94,
-        "changePct": 10,
-        "turnover": 227945115.35,
-        "turnoverRate": 5.54,
-        "marketCap": 4333295400,
-        "mainNet": 84207728,
-        "industry": "通用设备"
-      },
-      {
-        "code": "002297",
-        "name": "博云新材",
-        "price": 13.42,
-        "changePct": 10,
-        "turnover": 348130196.89,
-        "turnoverRate": 4.69,
-        "marketCap": 7691066671,
-        "mainNet": 95525507,
-        "industry": "航空装备Ⅱ"
-      },
-      {
-        "code": "000668",
-        "name": "荣丰控股",
-        "price": 13.31,
-        "changePct": 10,
-        "turnover": 52990179.34,
-        "turnoverRate": 2.8,
-        "marketCap": 2000367473,
-        "mainNet": 7409726,
-        "industry": "房地产开发"
-      },
-      {
-        "code": "002897",
-        "name": "意华股份",
-        "price": 52.59,
-        "changePct": 10,
-        "turnover": 987763901.8,
-        "turnoverRate": 10.47,
-        "marketCap": 10195043548,
-        "mainNet": 206377487,
-        "industry": "通信设备"
-      },
-      {
-        "code": "001280",
-        "name": "中国铀业",
-        "price": 51.27,
-        "changePct": 10,
-        "turnover": 574300404.78,
-        "turnoverRate": 1.9,
-        "marketCap": 106035681809,
-        "mainNet": 98874623,
-        "industry": "小金属"
-      },
-      {
-        "code": "603080",
-        "name": "新疆火炬",
-        "price": 23.88,
-        "changePct": 10,
-        "turnover": 349536516,
-        "turnoverRate": 10.92,
-        "marketCap": 3379020000,
-        "mainNet": 66386523,
-        "industry": "燃气Ⅱ"
-      },
-      {
-        "code": "000506",
-        "name": "招金黄金",
-        "price": 14.64,
-        "changePct": 9.99,
-        "turnover": 1063758147.18,
-        "turnoverRate": 8.1,
-        "marketCap": 13600820021,
-        "mainNet": 203226019,
-        "industry": "贵金属"
-      },
-      {
-        "code": "603273",
-        "name": "天元智能",
-        "price": 14.53,
-        "changePct": 9.99,
-        "turnover": 84659778,
-        "turnoverRate": 2.85,
-        "marketCap": 3130247302,
-        "mainNet": 23178129,
-        "industry": "工程机械"
-      },
-      {
-        "code": "002855",
-        "name": "捷荣技术",
-        "price": 14.42,
-        "changePct": 9.99,
-        "turnover": 492001881.22,
-        "turnoverRate": 14.39,
-        "marketCap": 3553371814,
-        "mainNet": -801858,
-        "industry": "消费电子"
-      },
-      {
-        "code": "601579",
-        "name": "会稽山",
-        "price": 24.22,
-        "changePct": 9.99,
-        "turnover": 1188326213,
-        "turnoverRate": 10.41,
-        "marketCap": 11612603766,
-        "mainNet": 76589713,
-        "industry": "非白酒"
-      },
-      {
-        "code": "600391",
-        "name": "航发科技",
-        "price": 34.69,
-        "changePct": 9.99,
-        "turnover": 380783516,
-        "turnoverRate": 3.4,
-        "marketCap": 11452187741,
-        "mainNet": 89596636,
-        "industry": "航空装备Ⅱ"
-      },
-      {
-        "code": "002086",
-        "name": "东方海洋",
-        "price": 5.84,
-        "changePct": 9.98,
-        "turnover": 2949158979.01,
-        "turnoverRate": 32.45,
-        "marketCap": 11440247560,
-        "mainNet": 367546352,
-        "industry": "农产品加工"
-      },
-      {
-        "code": "603098",
-        "name": "森特股份",
-        "price": 10.14,
-        "changePct": 9.98,
-        "turnover": 32736094,
-        "turnoverRate": 0.61,
-        "marketCap": 5470732577,
-        "mainNet": 15927144,
-        "industry": "专业工程"
-      },
-      {
-        "code": "002868",
-        "name": "绿康生化",
-        "price": 19.95,
-        "changePct": 9.98,
-        "turnover": 26610852.78,
-        "turnoverRate": 1.25,
-        "marketCap": 3100545948,
-        "mainNet": 12654668,
-        "industry": "动物保健Ⅱ"
-      },
-      {
-        "code": "603112",
-        "name": "华翔股份",
-        "price": 19.18,
-        "changePct": 9.98,
-        "turnover": 631421760,
-        "turnoverRate": 6.45,
-        "marketCap": 10356459671,
-        "mainNet": 14556494,
-        "industry": "家电零部件Ⅱ"
-      },
-      {
-        "code": "002272",
-        "name": "川润股份",
-        "price": 14.33,
-        "changePct": 9.98,
-        "turnover": 1031369048.37,
-        "turnoverRate": 17.85,
-        "marketCap": 6948291709,
-        "mainNet": 184512854,
-        "industry": "通用设备"
-      },
-      {
-        "code": "002735",
-        "name": "王子新材",
-        "price": 10.15,
-        "changePct": 9.97,
-        "turnover": 402546297,
-        "turnoverRate": 14.35,
-        "marketCap": 3808831683,
-        "mainNet": 88107103,
-        "industry": "包装印刷"
-      },
-      {
-        "code": "002786",
-        "name": "银宝山新",
-        "price": 6.4,
-        "changePct": 9.97,
-        "turnover": 31473271.2,
-        "turnoverRate": 1.03,
-        "marketCap": 3171916800,
-        "mainNet": 13514456,
-        "industry": "专用设备"
-      },
-      {
-        "code": "000521",
-        "name": "长虹美菱",
-        "price": 6.07,
-        "changePct": 9.96,
-        "turnover": 454142981.25,
-        "turnoverRate": 8.79,
-        "marketCap": 6251636950,
-        "mainNet": 44938909,
-        "industry": "白色家电"
-      },
-      {
-        "code": "002331",
-        "name": "皖通科技",
-        "price": 7.73,
-        "changePct": 9.96,
-        "turnover": 162558229.96,
-        "turnoverRate": 5.51,
-        "marketCap": 3894596183,
-        "mainNet": 50367370,
-        "industry": "IT服务Ⅱ"
-      },
-      {
-        "code": "600735",
-        "name": "ST新华锦",
-        "price": 4.97,
-        "changePct": 9.96,
-        "turnover": 26557391,
-        "turnoverRate": 1.29,
-        "marketCap": 2131027748,
-        "mainNet": 7607692,
-        "industry": "饰品"
-      },
-      {
-        "code": "002131",
-        "name": "利欧股份",
-        "price": 4.64,
-        "changePct": 9.95,
-        "turnover": 1945031218.2,
-        "turnoverRate": 7.36,
-        "marketCap": 31421053182,
-        "mainNet": 818827246,
-        "industry": "通用设备"
-      },
-      {
-        "code": "000889",
-        "name": "中嘉博创",
-        "price": 4.09,
-        "changePct": 9.95,
-        "turnover": 491440591.2,
-        "turnoverRate": 14.3,
-        "marketCap": 3829430664,
-        "mainNet": 129600847,
-        "industry": "通信服务"
-      },
-      {
-        "code": "000721",
-        "name": "西安饮食",
-        "price": 6.86,
-        "changePct": 9.94,
-        "turnover": 52890798.94,
-        "turnoverRate": 1.5,
-        "marketCap": 3937052153,
-        "mainNet": 32084418,
-        "industry": "酒店餐饮"
-      },
-      {
-        "code": "605388",
-        "name": "均瑶健康",
-        "price": 5.65,
-        "changePct": 9.92,
-        "turnover": 42243550,
-        "turnoverRate": 1.27,
-        "marketCap": 3392734600,
-        "mainNet": 21233527,
-        "industry": "饮料乳品"
-      },
-      {
-        "code": "688290",
-        "name": "景业智能",
-        "price": 48.07,
-        "changePct": 9.9,
-        "turnover": 67357362,
-        "turnoverRate": 1.46,
-        "marketCap": 4912259552,
-        "mainNet": 4707375,
-        "industry": "自动化设备"
-      },
-      {
-        "code": "600708",
-        "name": "光明地产",
-        "price": 2.13,
-        "changePct": 9.79,
-        "turnover": 73120539,
-        "turnoverRate": 1.6,
-        "marketCap": 4746996263,
-        "mainNet": 17006976,
-        "industry": "房地产开发"
-      },
-      {
-        "code": "301666",
-        "name": "大普微-UW",
-        "price": 293.46,
-        "changePct": 9.79,
-        "turnover": 1283174247.89,
-        "turnoverRate": 12.94,
-        "marketCap": 128012053006,
-        "mainNet": 139956839,
-        "industry": "计算机设备"
-      },
-      {
-        "code": "300662",
-        "name": "科锐国际",
-        "price": 21.92,
-        "changePct": 9.6,
-        "turnover": 155958398.22,
-        "turnoverRate": 3.75,
-        "marketCap": 4313995389,
-        "mainNet": 14496176,
-        "industry": "专业服务"
-      },
-      {
-        "code": "688656",
-        "name": "浩欧博",
-        "price": 124.72,
-        "changePct": 9.47,
-        "turnover": 131947554,
-        "turnoverRate": 1.73,
-        "marketCap": 7922042411,
-        "mainNet": 20341030,
-        "industry": "医疗器械"
-      },
-      {
-        "code": "688449",
-        "name": "联芸科技",
-        "price": 38.31,
-        "changePct": 9.46,
-        "turnover": 395276132,
-        "turnoverRate": 3.57,
-        "marketCap": 17622600000,
-        "mainNet": 40368045,
-        "industry": "半导体"
-      },
-      {
-        "code": "301171",
-        "name": "易点天下",
-        "price": 29.77,
-        "changePct": 9.45,
-        "turnover": 834101477.08,
-        "turnoverRate": 5.81,
-        "marketCap": 18431728704,
-        "mainNet": 107984380,
-        "industry": "广告营销"
+        "turnover": 281771901.22,
+        "turnoverRate": 4.68,
+        "marketCap": 7229349312,
+        "mainNet": 44065408,
+        "industry": "光学光电子"
       }
     ],
     "sectorLeaders": {
-      "BK1619": [],
-      "BK1616": [],
-      "BK1356": [],
-      "BK1288": [
+      "BK1295": [
+        {
+          "code": "603466",
+          "name": "风语筑",
+          "price": 15.95,
+          "changePct": 10,
+          "turnover": 1436009383,
+          "turnoverRate": 15.64,
+          "marketCap": 9487569826,
+          "mainNet": 333707367,
+          "industry": "数字媒体"
+        },
+        {
+          "code": "301313",
+          "name": "凡拓数创",
+          "price": 83.81,
+          "changePct": 5.98,
+          "turnover": 2290747119.99,
+          "turnoverRate": 35.01,
+          "marketCap": 8576562254,
+          "mainNet": -3825970,
+          "industry": "数字媒体"
+        }
+      ],
+      "BK1619": [
+        {
+          "code": "688456",
+          "name": "有研粉材",
+          "price": 60.39,
+          "changePct": 15.36,
+          "turnover": 984235764,
+          "turnoverRate": 16.57,
+          "marketCap": 6260027400,
+          "mainNet": 62150797,
+          "industry": "金属新材料"
+        },
         {
           "code": "300963",
           "name": "中洲特材",
-          "price": 11.18,
-          "changePct": 13.97,
-          "turnover": 423532305.71,
-          "turnoverRate": 11.69,
-          "marketCap": 5127595200,
-          "mainNet": 50631172,
+          "price": 11.3,
+          "changePct": 15.19,
+          "turnover": 557006900.87,
+          "turnoverRate": 15.17,
+          "marketCap": 5182632000,
+          "mainNet": 63608978,
           "industry": "金属新材料"
         },
         {
           "code": "300855",
           "name": "图南股份",
-          "price": 28.18,
-          "changePct": 11.78,
-          "turnover": 237257742.29,
-          "turnoverRate": 2.98,
-          "marketCap": 11146077670,
-          "mainNet": 22958739,
-          "industry": "金属新材料"
-        },
-        {
-          "code": "688456",
-          "name": "有研粉材",
-          "price": 58.27,
-          "changePct": 11.31,
-          "turnover": 616536014,
-          "turnoverRate": 10.61,
-          "marketCap": 6040268200,
-          "mainNet": 31027454,
-          "industry": "金属新材料"
-        },
-        {
-          "code": "600255",
-          "name": "鑫科材料",
-          "price": 2.84,
-          "changePct": 10.08,
-          "turnover": 100583973,
-          "turnoverRate": 1.96,
-          "marketCap": 5129457352,
-          "mainNet": 56284966,
+          "price": 28.17,
+          "changePct": 11.74,
+          "turnover": 415778573.09,
+          "turnoverRate": 5.17,
+          "marketCap": 11142122355,
+          "mainNet": 14148898,
           "industry": "金属新材料"
         },
         {
           "code": "688231",
           "name": "隆达股份",
-          "price": 17.34,
-          "changePct": 8.17,
-          "turnover": 71355079,
-          "turnoverRate": 1.32,
-          "marketCap": 5541504871,
-          "mainNet": 2190084,
-          "industry": "金属新材料"
-        },
-        {
-          "code": "603978",
-          "name": "深圳新星",
-          "price": 19.06,
-          "changePct": 7.56,
-          "turnover": 76709863,
-          "turnoverRate": 1.98,
-          "marketCap": 4023457339,
-          "mainNet": 5977275,
+          "price": 17.74,
+          "changePct": 10.67,
+          "turnover": 120876676,
+          "turnoverRate": 2.2,
+          "marketCap": 5669336587,
+          "mainNet": 2884162,
           "industry": "金属新材料"
         }
       ],
-      "BK1600": [
+      "BK1565": [
         {
-          "code": "688796",
-          "name": "百奥赛图",
-          "price": 70.66,
-          "changePct": 11.61,
-          "turnover": 171227829,
-          "turnoverRate": 6.53,
-          "marketCap": 31577842357,
-          "mainNet": 25630,
-          "industry": "医疗服务"
+          "code": "300795",
+          "name": "米奥会展",
+          "price": 11.44,
+          "changePct": 12.71,
+          "turnover": 242949449.11,
+          "turnoverRate": 12.56,
+          "marketCap": 3419345873,
+          "mainNet": -20181229,
+          "industry": "专业服务"
         },
         {
-          "code": "688222",
-          "name": "成都先导",
-          "price": 30.1,
-          "changePct": 7.89,
-          "turnover": 321700046,
-          "turnoverRate": 2.74,
-          "marketCap": 12075298571,
-          "mainNet": 22541015,
-          "industry": "医疗服务"
+          "code": "300860",
+          "name": "锋尚文化",
+          "price": 24.7,
+          "changePct": 4.57,
+          "turnover": 43958154.74,
+          "turnoverRate": 1.66,
+          "marketCap": 4654732858,
+          "mainNet": 4880792,
+          "industry": "专业服务"
         },
         {
-          "code": "688202",
-          "name": "美迪西",
-          "price": 68.8,
-          "changePct": 7.84,
-          "turnover": 285055827,
-          "turnoverRate": 3.19,
-          "marketCap": 9243430259,
-          "mainNet": -14679301,
-          "industry": "医疗服务"
+          "code": "600826",
+          "name": "兰生股份",
+          "price": 9.35,
+          "changePct": 3.77,
+          "turnover": 109381881,
+          "turnoverRate": 1.64,
+          "marketCap": 6771116361,
+          "mainNet": 2468110,
+          "industry": "专业服务"
+        }
+      ],
+      "BK1385": [
+        {
+          "code": "600879",
+          "name": "航天电子",
+          "price": 12.19,
+          "changePct": 10.02,
+          "turnover": 1555947713,
+          "turnoverRate": 4.02,
+          "marketCap": 40218458881,
+          "mainNet": 273239922,
+          "industry": "航天装备Ⅱ"
         },
         {
-          "code": "688265",
-          "name": "南模生物",
-          "price": 39.75,
-          "changePct": 7.75,
-          "turnover": 43010125,
-          "turnoverRate": 1.43,
-          "marketCap": 3099049642,
-          "mainNet": 2324063,
-          "industry": "医疗服务"
+          "code": "688523",
+          "name": "航天环宇",
+          "price": 30.5,
+          "changePct": 8.89,
+          "turnover": 155035354,
+          "turnoverRate": 1.29,
+          "marketCap": 12409840000,
+          "mainNet": -3840574,
+          "industry": "航天装备Ⅱ"
         },
         {
-          "code": "688131",
-          "name": "皓元医药",
-          "price": 91.45,
+          "code": "002829",
+          "name": "星网宇达",
+          "price": 13.47,
+          "changePct": 8.02,
+          "turnover": 103483860.16,
+          "turnoverRate": 5.24,
+          "marketCap": 2799192537,
+          "mainNet": -3419199,
+          "industry": "航天装备Ⅱ"
+        },
+        {
+          "code": "600118",
+          "name": "中国卫星",
+          "price": 51.77,
           "changePct": 7.52,
-          "turnover": 280908131,
-          "turnoverRate": 1.48,
-          "marketCap": 19500305450,
-          "mainNet": -7854492,
-          "industry": "医疗服务"
-        },
-        {
-          "code": "688046",
-          "name": "药康生物",
-          "price": 28.86,
-          "changePct": 7.41,
-          "turnover": 119975611,
-          "turnoverRate": 1.04,
-          "marketCap": 11837973732,
-          "mainNet": 3503713,
-          "industry": "医疗服务"
+          "turnover": 1994833911,
+          "turnoverRate": 3.37,
+          "marketCap": 61217462519,
+          "mainNet": 152617870,
+          "industry": "航天装备Ⅱ"
         }
       ],
-      "BK1295": [],
-      "BK1617": [],
-      "BK0732": [],
-      "BK1514": [],
-      "BK1559": []
+      "BK1617": [
+        {
+          "code": "001337",
+          "name": "四川黄金",
+          "price": 37.37,
+          "changePct": 10.01,
+          "turnover": 555908997.3,
+          "turnoverRate": 3.66,
+          "marketCap": 15695400000,
+          "mainNet": 122345564,
+          "industry": "贵金属"
+        },
+        {
+          "code": "000506",
+          "name": "招金黄金",
+          "price": 14.64,
+          "changePct": 9.99,
+          "turnover": 1219526056.18,
+          "turnoverRate": 9.25,
+          "marketCap": 13600820021,
+          "mainNet": 297047686,
+          "industry": "贵金属"
+        },
+        {
+          "code": "600988",
+          "name": "赤峰黄金",
+          "price": 40.5,
+          "changePct": 7.57,
+          "turnover": 2300375432,
+          "turnoverRate": 3.49,
+          "marketCap": 89558213315,
+          "mainNet": 175654704,
+          "industry": "贵金属"
+        },
+        {
+          "code": "601069",
+          "name": "西部黄金",
+          "price": 22.95,
+          "changePct": 7.24,
+          "turnover": 537948283,
+          "turnoverRate": 2.7,
+          "marketCap": 20907429873,
+          "mainNet": 53041632,
+          "industry": "贵金属"
+        }
+      ],
+      "BK1514": [
+        {
+          "code": "002069",
+          "name": "獐子岛",
+          "price": 4.26,
+          "changePct": 10.08,
+          "turnover": 313658915.04,
+          "turnoverRate": 11,
+          "marketCap": 3029337946,
+          "mainNet": 62497918,
+          "industry": "渔业"
+        },
+        {
+          "code": "600467",
+          "name": "好当家",
+          "price": 3.28,
+          "changePct": 10.07,
+          "turnover": 978472375,
+          "turnoverRate": 20.8,
+          "marketCap": 4792061317,
+          "mainNet": 361823873,
+          "industry": "渔业"
+        },
+        {
+          "code": "600257",
+          "name": "大湖股份",
+          "price": 4.87,
+          "changePct": 3.62,
+          "turnover": 121535251,
+          "turnoverRate": 5.25,
+          "marketCap": 2343625106,
+          "mainNet": 8233364,
+          "industry": "渔业"
+        },
+        {
+          "code": "300094",
+          "name": "国联水产",
+          "price": 3.19,
+          "changePct": 3.57,
+          "turnover": 470500127.42,
+          "turnoverRate": 13.56,
+          "marketCap": 3598853537,
+          "mainNet": -3905915,
+          "industry": "渔业"
+        }
+      ],
+      "BK1559": [
+        {
+          "code": "000721",
+          "name": "西安饮食",
+          "price": 6.86,
+          "changePct": 9.94,
+          "turnover": 59687686.94,
+          "turnoverRate": 1.7,
+          "marketCap": 3937052153,
+          "mainNet": 33614686,
+          "industry": "酒店餐饮"
+        },
+        {
+          "code": "002186",
+          "name": "全 聚 德",
+          "price": 8.86,
+          "changePct": 6.24,
+          "turnover": 110439437.44,
+          "turnoverRate": 4.14,
+          "marketCap": 2719325270,
+          "mainNet": -4310425,
+          "industry": "酒店餐饮"
+        },
+        {
+          "code": "002306",
+          "name": "ST云网",
+          "price": 1.39,
+          "changePct": 6.11,
+          "turnover": 15809303,
+          "turnoverRate": 1.44,
+          "marketCap": 1208969875,
+          "mainNet": 1616324,
+          "industry": "酒店餐饮"
+        },
+        {
+          "code": "605108",
+          "name": "同庆楼",
+          "price": 11.4,
+          "changePct": 4.49,
+          "turnover": 64839896,
+          "turnoverRate": 2.22,
+          "marketCap": 2952600148,
+          "mainNet": 5640901,
+          "industry": "酒店餐饮"
+        }
+      ],
+      "BK0732": [
+        {
+          "code": "001337",
+          "name": "四川黄金",
+          "price": 37.37,
+          "changePct": 10.01,
+          "turnover": 555908997.3,
+          "turnoverRate": 3.66,
+          "marketCap": 15695400000,
+          "mainNet": 122345564,
+          "industry": "贵金属"
+        },
+        {
+          "code": "000506",
+          "name": "招金黄金",
+          "price": 14.64,
+          "changePct": 9.99,
+          "turnover": 1219526056.18,
+          "turnoverRate": 9.25,
+          "marketCap": 13600820021,
+          "mainNet": 297047686,
+          "industry": "贵金属"
+        },
+        {
+          "code": "600988",
+          "name": "赤峰黄金",
+          "price": 40.5,
+          "changePct": 7.57,
+          "turnover": 2300375432,
+          "turnoverRate": 3.49,
+          "marketCap": 89558213315,
+          "mainNet": 175654704,
+          "industry": "贵金属"
+        },
+        {
+          "code": "601069",
+          "name": "西部黄金",
+          "price": 22.95,
+          "changePct": 7.24,
+          "turnover": 537948283,
+          "turnoverRate": 2.7,
+          "marketCap": 20907429873,
+          "mainNet": 53041632,
+          "industry": "贵金属"
+        },
+        {
+          "code": "000975",
+          "name": "山金国际",
+          "price": 25.78,
+          "changePct": 6.57,
+          "turnover": 1226418213.65,
+          "turnoverRate": 1.91,
+          "marketCap": 71475757300,
+          "mainNet": 60419621,
+          "industry": "贵金属"
+        },
+        {
+          "code": "002155",
+          "name": "湖南黄金",
+          "price": 18.61,
+          "changePct": 6.53,
+          "turnover": 1176394319.86,
+          "turnoverRate": 4.14,
+          "marketCap": 29080940991,
+          "mainNet": 162291949,
+          "industry": "贵金属"
+        }
+      ],
+      "BK1232": [
+        {
+          "code": "600879",
+          "name": "航天电子",
+          "price": 12.19,
+          "changePct": 10.02,
+          "turnover": 1555947713,
+          "turnoverRate": 4.02,
+          "marketCap": 40218458881,
+          "mainNet": 273239922,
+          "industry": "航天装备Ⅱ"
+        },
+        {
+          "code": "688523",
+          "name": "航天环宇",
+          "price": 30.5,
+          "changePct": 8.89,
+          "turnover": 155035354,
+          "turnoverRate": 1.29,
+          "marketCap": 12409840000,
+          "mainNet": -3840574,
+          "industry": "航天装备Ⅱ"
+        },
+        {
+          "code": "002829",
+          "name": "星网宇达",
+          "price": 13.47,
+          "changePct": 8.02,
+          "turnover": 103483860.16,
+          "turnoverRate": 5.24,
+          "marketCap": 2799192537,
+          "mainNet": -3419199,
+          "industry": "航天装备Ⅱ"
+        },
+        {
+          "code": "600118",
+          "name": "中国卫星",
+          "price": 51.77,
+          "changePct": 7.52,
+          "turnover": 1994833911,
+          "turnoverRate": 3.37,
+          "marketCap": 61217462519,
+          "mainNet": 152617870,
+          "industry": "航天装备Ⅱ"
+        }
+      ]
     },
     "history": [
       {
@@ -16894,27 +17153,16 @@
       {
         "date": "2026-12-08",
         "open": 3600.1,
-        "close": 3620.62,
-        "high": 3621.25,
+        "close": 3639.59,
+        "high": 3644.41,
         "low": 3583.17,
-        "volume": 255092844,
-        "amplitude": 0.52,
-        "amount": 396263580000,
-        "changePct": 0.56
+        "volume": 463646977,
+        "amplitude": 0.95,
+        "amount": 743141960000,
+        "changePct": 1.08
       }
     ],
     "history90": [
-      {
-        "date": "2026-07-27",
-        "open": 3808.9,
-        "close": 3858.25,
-        "high": 3858.31,
-        "low": 3793.45,
-        "volume": 504879454,
-        "amplitude": 1.04,
-        "amount": 1031312143100,
-        "changePct": 1.2956496626322478
-      },
       {
         "date": "2026-07-28",
         "open": 3823.13,
@@ -16924,7 +17172,7 @@
         "volume": 494829126,
         "amplitude": 1.02,
         "amount": 949683080100,
-        "changePct": -1.164776777036225
+        "changePct": -0.2568576009709389
       },
       {
         "date": "2026-07-29",
@@ -17897,13 +18145,13 @@
       {
         "date": "2026-12-08",
         "open": 3600.1,
-        "close": 3620.62,
-        "high": 3621.25,
+        "close": 3639.59,
+        "high": 3644.41,
         "low": 3583.17,
-        "volume": 255092844,
-        "amplitude": 0.52,
-        "amount": 396263580000,
-        "changePct": 0.56
+        "volume": 463646977,
+        "amplitude": 0.95,
+        "amount": 743141960000,
+        "changePct": 1.08
       }
     ],
     "sentiment": {
@@ -17922,11 +18170,11 @@
     },
     "mainFlow": {
       "date": "2026-12-08",
-      "mainNet": 6438371840,
-      "smallNet": -1521418240,
-      "mediumNet": -4914032640,
-      "largeNet": 2713202688,
-      "superLargeNet": 3725169152
+      "mainNet": 19912454144,
+      "smallNet": -7697793024,
+      "mediumNet": -12214665216,
+      "largeNet": 6807949312,
+      "superLargeNet": 13104504832
     },
     "news": [
       {
@@ -18011,31 +18259,31 @@
       }
     ],
     "technical": {
-      "ma5": 3634.3419999999996,
-      "ma20": 3600.1894999999995,
-      "ma60": 3719.7746666666662,
+      "ma5": 3638.136,
+      "ma20": 3601.138,
+      "ma60": 3720.090833333333,
       "high20": 3699.58,
       "low20": 3455.04,
-      "averageTurnover20": 754442442185,
-      "averageTurnover5": 725560357880,
+      "averageTurnover20": 771786361185,
+      "averageTurnover5": 794936033880,
       "aboveMa20": true,
       "aboveMa60": false
     },
     "style": {
-      "largeCap": 0.32,
-      "smallCap": 2.57,
-      "megaCap": -0.15,
-      "growth": 1.36,
-      "spread": -2.25,
+      "largeCap": 0.49,
+      "smallCap": 3.26,
+      "megaCap": -0.06,
+      "growth": 1.51,
+      "spread": -2.7699999999999996,
       "label": "中小盘风格相对占优"
     },
-    "volumeRatio": 1.1125649394393105,
+    "volumeRatio": 2.0183574086593685,
     "watchPoints": [
-      "上证指数20日均线位于3600.19点，当前收盘在均线上方",
+      "上证指数20日均线位于3601.14点，当前收盘在均线上方",
       "近20个交易日低点3455.04点，可作为短期区间风险参考",
-      "沪深成交额为20日均值的1.11倍，量能接近常态",
-      "上涨家数占比91.5%，观察次日能否回到50%以上",
-      "沪深300相对中证1000强弱为-2.25个百分点"
+      "沪深成交额为20日均值的2.02倍，明显放量",
+      "上涨家数占比94.1%，观察次日能否回到50%以上",
+      "沪深300相对中证1000强弱为-2.77个百分点"
     ],
     "dataQuality": {
       "breadth": true,
@@ -18045,74 +18293,190 @@
       "mainFlow": true,
       "news": true
     },
-    "recap": "整体偏强。上证指数涨0.56%，深证成指涨1.36%，创业板指涨1.36%，科创50涨1.84%；全市场4804只上涨、445只下跌、49只平盘。涨跌停生态数据暂不可用，主力资金净流入64.4亿元。中小盘风格相对占优，沪深300与中证1000日涨幅差-2.25个百分点。领涨行业为其他数字媒体+7.54%、黄金+6.85%、贵金属+6.61%，表现靠后的行业包括果蔬加工、国有大型银行Ⅲ；上证指数收于20日均线上方。",
+    "recap": "整体偏强。上证指数涨1.08%，深证成指涨1.59%，创业板指涨1.51%，科创50涨2.84%；全市场4950只上涨、312只下跌、36只平盘。涨跌停生态数据暂不可用，主力资金净流入199.1亿元。中小盘风格相对占优，沪深300与中证1000日涨幅差-2.77个百分点。领涨行业为其他数字媒体+7.99%、其他金属新材料+7.61%、会展服务+7.02%，表现靠后的行业包括果蔬加工、国有大型银行Ⅲ；上证指数收于20日均线上方。",
     "sourceName": "腾讯证券 + 东方财富公开行情",
     "sourceUrl": "https://gu.qq.com/",
     "extensionErrors": [
-      "sectorLeaders:其他数字媒体: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:黄金: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:贵金属: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:水产养殖: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:餐饮: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:品牌化妆品: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:运动服装: HTTPError: HTTP Error 502: Bad Gateway",
       "limitUp: AttributeError: 'NoneType' object has no attribute 'get'",
       "limitDown: AttributeError: 'NoneType' object has no attribute 'get'",
       "broken: AttributeError: 'NoneType' object has no attribute 'get'",
-      "yesterday: AttributeError: 'NoneType' object has no attribute 'get'",
-      "板块成分 黄金: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1617%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 其他数字媒体: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1295%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 贵金属: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK0732%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 水产养殖: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1514%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 白银: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1616%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 其他金属新材料: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1619%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 其他饰品: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1356%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 餐饮: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1559%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa"
+      "yesterday: AttributeError: 'NoneType' object has no attribute 'get'"
     ],
     "unavailable": false,
     "tradingPlan": {
       "asOfDate": "2026-12-08",
       "regime": "积极试错",
       "positionGuide": "50%—70%",
-      "upRatio": 0.9067572668931673,
-      "indexAverage": 1.335,
+      "upRatio": 0.9343148357870895,
+      "indexAverage": 1.795,
       "riskLevel": "中低",
       "summary": "指数、广度和主线共振，可逐步提高仓位，但仍以龙头确认为前提。 近期主线延续性较好，保留原有确认条件并适度提高主线权重。",
       "mainlines": [
         {
           "name": "其他数字媒体",
-          "changePct": 7.54,
+          "changePct": 7.99,
           "mode": "观察",
-          "leaders": [],
-          "score": 7.84
-        },
-        {
-          "name": "黄金",
-          "changePct": 6.85,
-          "mode": "观察",
-          "leaders": [],
-          "score": 6.85
-        },
-        {
-          "name": "贵金属",
-          "changePct": 6.61,
-          "mode": "观察",
-          "leaders": [],
-          "score": 6.61
-        },
-        {
-          "name": "水产养殖",
-          "changePct": 6.59,
-          "mode": "观察",
-          "leaders": [],
-          "score": 6.59
+          "leaders": [
+            {
+              "code": "603466",
+              "name": "风语筑",
+              "changePct": 10,
+              "turnover": 1436009383,
+              "role": "龙头候选",
+              "entry": "不追高开超过5%；10:00后仍站稳分时均价、板块至少2只红盘，才考虑小仓试错。",
+              "invalidation": "跌破昨收 14.50 元、分时均价或板块转绿，放弃。"
+            },
+            {
+              "code": "301313",
+              "name": "凡拓数创",
+              "changePct": 5.98,
+              "turnover": 2290747119.99,
+              "role": "前排",
+              "entry": "先等龙头维持强势，再看前排承接；不主动猜板、不接高开秒板。",
+              "invalidation": "龙头炸板或本股跌破分时均价，取消关注。"
+            }
+          ],
+          "score": 8.790000000000001
         },
         {
           "name": "其他金属新材料",
-          "changePct": 6.3,
+          "changePct": 7.61,
           "mode": "观察",
-          "leaders": [],
-          "score": 6.3
+          "leaders": [
+            {
+              "code": "688456",
+              "name": "有研粉材",
+              "changePct": 15.36,
+              "turnover": 984235764,
+              "role": "龙头候选",
+              "entry": "不追高开超过5%；10:00后仍站稳分时均价、板块至少2只红盘，才考虑小仓试错。",
+              "invalidation": "跌破昨收 52.35 元、分时均价或板块转绿，放弃。"
+            },
+            {
+              "code": "300963",
+              "name": "中洲特材",
+              "changePct": 15.19,
+              "turnover": 557006900.87,
+              "role": "前排",
+              "entry": "先等龙头维持强势，再看前排承接；不主动猜板、不接高开秒板。",
+              "invalidation": "龙头炸板或本股跌破分时均价，取消关注。"
+            },
+            {
+              "code": "300855",
+              "name": "图南股份",
+              "changePct": 11.74,
+              "turnover": 415778573.09,
+              "role": "跟风",
+              "entry": "只做板块扩散后的低位补涨，不追连续加速，优先观察成交是否持续放大。",
+              "invalidation": "龙头转弱、板块红盘少于2只或本股跌破昨收，取消。"
+            }
+          ],
+          "score": 8.36
+        },
+        {
+          "name": "会展服务",
+          "changePct": 7.02,
+          "mode": "观察",
+          "leaders": [
+            {
+              "code": "300795",
+              "name": "米奥会展",
+              "changePct": 12.71,
+              "turnover": 242949449.11,
+              "role": "龙头候选",
+              "entry": "不追高开超过5%；10:00后仍站稳分时均价、板块至少2只红盘，才考虑小仓试错。",
+              "invalidation": "跌破昨收 10.15 元、分时均价或板块转绿，放弃。"
+            },
+            {
+              "code": "300860",
+              "name": "锋尚文化",
+              "changePct": 4.57,
+              "turnover": 43958154.74,
+              "role": "前排",
+              "entry": "先等龙头维持强势，再看前排承接；不主动猜板、不接高开秒板。",
+              "invalidation": "龙头炸板或本股跌破分时均价，取消关注。"
+            },
+            {
+              "code": "600826",
+              "name": "兰生股份",
+              "changePct": 3.77,
+              "turnover": 109381881,
+              "role": "跟风",
+              "entry": "只做板块扩散后的低位补涨，不追连续加速，优先观察成交是否持续放大。",
+              "invalidation": "龙头转弱、板块红盘少于2只或本股跌破昨收，取消。"
+            }
+          ],
+          "score": 7.77
+        },
+        {
+          "name": "航天装备",
+          "changePct": 6.96,
+          "mode": "观察",
+          "leaders": [
+            {
+              "code": "600879",
+              "name": "航天电子",
+              "changePct": 10.02,
+              "turnover": 1555947713,
+              "role": "龙头候选",
+              "entry": "不追高开超过5%；10:00后仍站稳分时均价、板块至少2只红盘，才考虑小仓试错。",
+              "invalidation": "跌破昨收 11.08 元、分时均价或板块转绿，放弃。"
+            },
+            {
+              "code": "688523",
+              "name": "航天环宇",
+              "changePct": 8.89,
+              "turnover": 155035354,
+              "role": "前排",
+              "entry": "先等龙头维持强势，再看前排承接；不主动猜板、不接高开秒板。",
+              "invalidation": "龙头炸板或本股跌破分时均价，取消关注。"
+            },
+            {
+              "code": "002829",
+              "name": "星网宇达",
+              "changePct": 8.02,
+              "turnover": 103483860.16,
+              "role": "跟风",
+              "entry": "只做板块扩散后的低位补涨，不追连续加速，优先观察成交是否持续放大。",
+              "invalidation": "龙头转弱、板块红盘少于2只或本股跌破昨收，取消。"
+            }
+          ],
+          "score": 7.71
+        },
+        {
+          "name": "黄金",
+          "changePct": 6.92,
+          "mode": "观察",
+          "leaders": [
+            {
+              "code": "001337",
+              "name": "四川黄金",
+              "changePct": 10.01,
+              "turnover": 555908997.3,
+              "role": "龙头候选",
+              "entry": "不追高开超过5%；10:00后仍站稳分时均价、板块至少2只红盘，才考虑小仓试错。",
+              "invalidation": "跌破昨收 33.97 元、分时均价或板块转绿，放弃。"
+            },
+            {
+              "code": "000506",
+              "name": "招金黄金",
+              "changePct": 9.99,
+              "turnover": 1219526056.18,
+              "role": "前排",
+              "entry": "先等龙头维持强势，再看前排承接；不主动猜板、不接高开秒板。",
+              "invalidation": "龙头炸板或本股跌破分时均价，取消关注。"
+            },
+            {
+              "code": "600988",
+              "name": "赤峰黄金",
+              "changePct": 7.57,
+              "turnover": 2300375432,
+              "role": "跟风",
+              "entry": "只做板块扩散后的低位补涨，不追连续加速，优先观察成交是否持续放大。",
+              "invalidation": "龙头转弱、板块红盘少于2只或本股跌破昨收，取消。"
+            }
+          ],
+          "score": 7.67
         }
       ],
       "entryConditions": [
@@ -18140,7 +18504,7 @@
         "历史校验：用下一交易日结果验证方向与主线，并动态调整后续权重"
       ],
       "disclaimer": "仅按公开行情生成条件式复盘，不构成投资建议；盘中数据会变化。",
-      "positionAnchor": 3620.62,
+      "positionAnchor": 3639.59,
       "learningApplied": {
         "samples": 24,
         "planAccuracy": 0.4583333333333333,
@@ -18156,6 +18520,9 @@
         "adjustmentLabel": "提高主线权重"
       }
     },
+    "staleFields": [
+      "消息面"
+    ],
     "recommendationHistory": [
       {
         "recommendationDate": "2026-12-03",
