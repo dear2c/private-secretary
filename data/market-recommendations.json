@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T00:14:09.281Z",
+  "updatedAt": "2026-12-10T04:25:36.902Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 24,
-    "planAccuracy": 0.4583333333333333,
+    "samples": 25,
+    "planAccuracy": 0.48,
     "mainlineHitRate": 0.7368421052631579,
     "mainlineSamples": 38,
     "sectorAdjustments": {
@@ -16,6 +16,75 @@
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-08",
+      "validationDate": "2026-12-10",
+      "recommendedRegime": "积极试错",
+      "positionGuide": "50%—70%",
+      "planCorrect": true,
+      "actualIndexAverage": 2.42,
+      "actualUpRatio": null,
+      "mainlineHitRate": null,
+      "mainlineResults": [
+        {
+          "name": "其他数字媒体",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "其他金属新材料",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "会展服务",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "航天装备",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "黄金",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        }
+      ],
+      "avoidedResults": [
+        {
+          "name": "果蔬加工",
+          "actualChangePct": null
+        },
+        {
+          "name": "国有大型银行Ⅲ",
+          "actualChangePct": null
+        },
+        {
+          "name": "白酒Ⅱ",
+          "actualChangePct": null
+        },
+        {
+          "name": "白酒Ⅲ",
+          "actualChangePct": null
+        }
+      ],
+      "score": 75,
+      "lessons": [
+        "次日板块匹配数据不足，本条建议仅验证市场方向，不据此大幅修改模型。"
+      ]
+    },
     {
       "recommendationDate": "2026-12-03",
       "validationDate": "2026-12-08",
