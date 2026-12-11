@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T04:25:36.902Z",
+  "updatedAt": "2026-12-11T06:43:16.196Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 25,
-    "planAccuracy": 0.48,
-    "mainlineHitRate": 0.7368421052631579,
-    "mainlineSamples": 38,
+    "samples": 26,
+    "planAccuracy": 0.5,
+    "mainlineHitRate": 0.7,
+    "mainlineSamples": 40,
     "sectorAdjustments": {
       "教育运营及其他": -0.2,
       "其他数字媒体": 0.3,
@@ -16,6 +16,58 @@
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-10",
+      "validationDate": "2026-12-11",
+      "recommendedRegime": "震荡确认",
+      "positionGuide": "30%—60%",
+      "planCorrect": true,
+      "actualIndexAverage": -0.8016666666666666,
+      "actualUpRatio": 0.5708891825561638,
+      "mainlineHitRate": 0,
+      "mainlineResults": [
+        {
+          "name": "其他医疗服务",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "半导体设备",
+          "matchedSector": "半导体设备",
+          "actualChangePct": -3.06,
+          "evaluated": true,
+          "hit": false
+        },
+        {
+          "name": "半导体材料",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "自然景区",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "半导体",
+          "matchedSector": "半导体设备",
+          "actualChangePct": -3.06,
+          "evaluated": true,
+          "hit": false
+        }
+      ],
+      "avoidedResults": [],
+      "score": 50,
+      "lessons": [
+        "半导体设备、半导体未延续，降低同方向主线的排序权重。"
+      ]
+    },
     {
       "recommendationDate": "2026-12-08",
       "validationDate": "2026-12-10",
