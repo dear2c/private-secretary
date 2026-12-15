@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12T06:40:55.970Z",
+  "updatedAt": "2026-12-15T10:56:44.988Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 26,
-    "planAccuracy": 0.5,
+    "samples": 27,
+    "planAccuracy": 0.5185185185185185,
     "mainlineHitRate": 0.7,
     "mainlineSamples": 40,
     "sectorAdjustments": {
@@ -16,6 +16,75 @@
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-11",
+      "validationDate": "2026-12-15",
+      "recommendedRegime": "防守优先",
+      "positionGuide": "10%—35%",
+      "planCorrect": true,
+      "actualIndexAverage": 0.22166666666666665,
+      "actualUpRatio": 0.38689577039274925,
+      "mainlineHitRate": null,
+      "mainlineResults": [
+        {
+          "name": "其他养殖",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "院线",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "人工景区",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "清洁小家电",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "蓄电池及其他电池",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        }
+      ],
+      "avoidedResults": [
+        {
+          "name": "白银",
+          "actualChangePct": null
+        },
+        {
+          "name": "集成电路制造",
+          "actualChangePct": null
+        },
+        {
+          "name": "贵金属",
+          "actualChangePct": null
+        },
+        {
+          "name": "黄金",
+          "actualChangePct": null
+        }
+      ],
+      "score": 75,
+      "lessons": [
+        "次日板块匹配数据不足，本条建议仅验证市场方向，不据此大幅修改模型。"
+      ]
+    },
     {
       "recommendationDate": "2026-12-10",
       "validationDate": "2026-12-11",
