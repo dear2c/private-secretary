@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T10:56:44.988Z",
+  "updatedAt": "2026-12-16T06:43:44.161Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 27,
-    "planAccuracy": 0.5185185185185185,
-    "mainlineHitRate": 0.7,
-    "mainlineSamples": 40,
+    "samples": 28,
+    "planAccuracy": 0.5357142857142857,
+    "mainlineHitRate": 0.7142857142857143,
+    "mainlineSamples": 42,
     "sectorAdjustments": {
       "教育运营及其他": -0.2,
       "其他数字媒体": 0.3,
@@ -16,6 +16,58 @@
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-15",
+      "validationDate": "2026-12-16",
+      "recommendedRegime": "防守优先",
+      "positionGuide": "10%—35%",
+      "planCorrect": true,
+      "actualIndexAverage": 0.435,
+      "actualUpRatio": 0.2772950510011334,
+      "mainlineHitRate": 1,
+      "mainlineResults": [
+        {
+          "name": "电机机器人",
+          "matchedSector": "机器人",
+          "actualChangePct": 2.04,
+          "evaluated": true,
+          "hit": true
+        },
+        {
+          "name": "半导体设备",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "化纤纺织",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "锂电专用设备",
+          "matchedSector": "锂",
+          "actualChangePct": 2.42,
+          "evaluated": true,
+          "hit": true
+        },
+        {
+          "name": "空调",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        }
+      ],
+      "avoidedResults": [],
+      "score": 100,
+      "lessons": [
+        "电机机器人、锂电专用设备获得次日承接，保留其板块强度与成交额要求。"
+      ]
+    },
     {
       "recommendationDate": "2026-12-11",
       "validationDate": "2026-12-15",

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T10:56:44.988Z",
-  "generatedAtLocal": "2026/12/15 18:56",
-  "dateLabel": "2026-12-15",
+  "generatedAt": "2026-12-16T06:43:44.161Z",
+  "generatedAtLocal": "2026/12/16 14:43",
+  "dateLabel": "2026-12-16",
   "notificationTime": "21:30",
   "engineeringReminderTime": "18:00",
   "engineeringReminderWeekday": 5,
@@ -15385,195 +15385,415 @@
     }
   },
   "market": {
-    "asOfDate": "2026-12-15",
+    "asOfDate": "2026-12-16",
     "indices": [
       {
         "code": "000001",
         "name": "上证指数",
-        "price": 3627.56,
-        "change": -5.03,
-        "changePct": -0.14,
-        "volume": 442483357,
-        "turnover": 649506500000
+        "price": 3624.79,
+        "change": -2.77,
+        "changePct": -0.08,
+        "volume": 380510205,
+        "turnover": 614133500000
       },
       {
         "code": "399001",
         "name": "深证成指",
-        "price": 10771.87,
-        "change": 22.99,
-        "changePct": 0.21,
-        "volume": 504930709,
-        "turnover": 702039320000
+        "price": 10824.67,
+        "change": 52.8,
+        "changePct": 0.49,
+        "volume": 452956893,
+        "turnover": 686853770000
       },
       {
         "code": "399006",
         "name": "创业板指",
-        "price": 2329.16,
-        "change": 6.52,
-        "changePct": 0.28,
-        "volume": 138083642,
-        "turnover": 310105610000
+        "price": 2364.96,
+        "change": 35.8,
+        "changePct": 1.54,
+        "volume": 127379394,
+        "turnover": 319308920000
       },
       {
         "code": "000688",
         "name": "科创50",
-        "price": 1343.8,
-        "change": 10.68,
-        "changePct": 0.8,
-        "volume": 10805629,
-        "turnover": 82276310000
+        "price": 1348.54,
+        "change": 4.74,
+        "changePct": 0.35,
+        "volume": 10459257,
+        "turnover": 90526230000
       },
       {
         "code": "000300",
         "name": "沪深300",
-        "price": 3991.33,
-        "change": -6.92,
-        "changePct": -0.17,
-        "volume": 144589158,
-        "turnover": 363857200000
+        "price": 4000.4,
+        "change": 9.07,
+        "changePct": 0.23,
+        "volume": 125995767,
+        "turnover": 375524790000
       },
       {
         "code": "000905",
         "name": "中证500",
-        "price": 6556.75,
-        "change": 34.25,
-        "changePct": 0.53,
-        "volume": 132596170,
-        "turnover": 227371430000
+        "price": 6572.07,
+        "change": 15.32,
+        "changePct": 0.23,
+        "volume": 119980059,
+        "turnover": 230648750000
       },
       {
         "code": "000852",
         "name": "中证1000",
-        "price": 6195.61,
-        "change": 21.87,
-        "changePct": 0.35,
-        "volume": 189297636,
-        "turnover": 274036190000
+        "price": 6200.59,
+        "change": 4.98,
+        "changePct": 0.08,
+        "volume": 167112663,
+        "turnover": 259064230000
       },
       {
         "code": "000016",
         "name": "上证50",
-        "price": 2777.92,
-        "change": -17.75,
-        "changePct": -0.63,
-        "volume": 32528231,
-        "turnover": 105140120000
+        "price": 2780.55,
+        "change": 2.63,
+        "changePct": 0.09,
+        "volume": 27215645,
+        "turnover": 102361050000
       },
       {
         "code": "899050",
         "name": "北证50",
-        "price": 824.55,
-        "change": 3.92,
-        "changePct": 0.48,
-        "volume": 5084712,
-        "turnover": 9094816800
+        "price": 827.64,
+        "change": 3.09,
+        "changePct": 0.37,
+        "volume": 4439182,
+        "turnover": 8351506899.999999
       }
     ],
     "breadth": {
-      "advancing": 2049,
-      "declining": 3077,
-      "flat": 170,
+      "advancing": 1468,
+      "declining": 3704,
+      "flat": 122,
       "available": true
     },
-    "turnover": 1351545820000,
+    "turnover": 1300987270000,
     "topSectors": [
       {
-        "code": "BK1326",
-        "name": "半导体设备",
-        "changePct": 3.87,
-        "turnover": 40194087181
+        "code": "BK1556",
+        "name": "教育运营及其他",
+        "changePct": 4.94,
+        "turnover": 196276782
       },
       {
-        "code": "BK1304",
-        "name": "锂电专用设备",
-        "changePct": 3.62,
-        "turnover": 4624065212
+        "code": "BK1503",
+        "name": "果蔬加工",
+        "changePct": 3.84,
+        "turnover": 183309037
       },
       {
-        "code": "BK1450",
-        "name": "空调",
-        "changePct": 3.53,
-        "turnover": 5295087341
+        "code": "BK1621",
+        "name": "锂",
+        "changePct": 2.42,
+        "turnover": 6190541714
       },
       {
-        "code": "BK1307",
-        "name": "电机Ⅲ",
-        "changePct": 3.42,
-        "turnover": 6587268356
+        "code": "BK1592",
+        "name": "通信线缆及配套",
+        "changePct": 2.36,
+        "turnover": 12514486522
       },
       {
-        "code": "BK1030",
-        "name": "电机Ⅱ",
-        "changePct": 3.42,
-        "turnover": 6587268356
+        "code": "BK1408",
+        "name": "机器人",
+        "changePct": 2.04,
+        "turnover": 14592536413
       },
       {
-        "code": "BK1347",
-        "name": "纺织鞋类制造",
-        "changePct": 3,
-        "turnover": 162458816
+        "code": "BK1466",
+        "name": "管材",
+        "changePct": 2,
+        "turnover": 381145279
       },
       {
-        "code": "BK1519",
-        "name": "电动乘用车",
-        "changePct": 2.96,
-        "turnover": 5049755611
+        "code": "BK1015",
+        "name": "能源金属",
+        "changePct": 1.95,
+        "turnover": 8019016696
       },
       {
-        "code": "BK1348",
-        "name": "辅料",
-        "changePct": 2.51,
-        "turnover": 451654278
+        "code": "BK1448",
+        "name": "横向通用软件",
+        "changePct": 1.84,
+        "turnover": 13986228164
       },
       {
-        "code": "BK1381",
-        "name": "燃气Ⅲ",
-        "changePct": 2.5,
-        "turnover": 5001325955
+        "code": "BK1319",
+        "name": "硅料硅片",
+        "changePct": 1.63,
+        "turnover": 2741172189
       },
       {
-        "code": "BK1028",
-        "name": "燃气Ⅱ",
-        "changePct": 2.5,
-        "turnover": 5001325955
+        "code": "BK1340",
+        "name": "印制电路板",
+        "changePct": 1.62,
+        "turnover": 52740710118
       },
       {
-        "code": "BK1626",
-        "name": "稀土",
-        "changePct": 2.3,
-        "turnover": 2825018134
+        "code": "BK1318",
+        "name": "光伏主材",
+        "changePct": 1.6,
+        "turnover": 1005434501
       },
       {
-        "code": "BK1327",
-        "name": "分立器件",
-        "changePct": 2.29,
-        "turnover": 12938215003
+        "code": "BK1407",
+        "name": "工控设备",
+        "changePct": 1.56,
+        "turnover": 10210510031
       }
     ],
-    "laggingSectors": [],
+    "laggingSectors": [
+      {
+        "code": "BK1295",
+        "name": "其他数字媒体",
+        "changePct": -6.65,
+        "turnover": 3476468234
+      },
+      {
+        "code": "BK1514",
+        "name": "水产养殖",
+        "changePct": -4.96,
+        "turnover": 1042437842
+      },
+      {
+        "code": "BK1321",
+        "name": "火电设备",
+        "changePct": -4.77,
+        "turnover": 255466171
+      },
+      {
+        "code": "BK1559",
+        "name": "餐饮",
+        "changePct": -4.61,
+        "turnover": 564837275
+      },
+      {
+        "code": "BK1551",
+        "name": "百货",
+        "changePct": -4.42,
+        "turnover": 4612528556
+      },
+      {
+        "code": "BK1563",
+        "name": "自然景区",
+        "changePct": -4.4,
+        "turnover": 3249855622
+      },
+      {
+        "code": "BK1562",
+        "name": "人工景区",
+        "changePct": -4.18,
+        "turnover": 882990088
+      },
+      {
+        "code": "BK1552",
+        "name": "超市",
+        "changePct": -4.06,
+        "turnover": 2112499453
+      },
+      {
+        "code": "BK1271",
+        "name": "酒店餐饮",
+        "changePct": -3.98,
+        "turnover": 1527958149
+      },
+      {
+        "code": "BK1272",
+        "name": "旅游及景区",
+        "changePct": -3.98,
+        "turnover": 4795130099
+      },
+      {
+        "code": "BK1260",
+        "name": "渔业",
+        "changePct": -3.88,
+        "turnover": 1226613190
+      },
+      {
+        "code": "BK1300",
+        "name": "院线",
+        "changePct": -3.7,
+        "turnover": 1096211772
+      }
+    ],
     "topStocks": [],
     "sectorLeaders": {
-      "BK1326": [],
-      "BK1304": [],
-      "BK1450": [],
-      "BK1307": [],
-      "BK1030": [],
-      "BK1347": [],
-      "BK1519": [],
-      "BK1348": []
+      "BK1556": [],
+      "BK1448": [],
+      "BK1407": [
+        {
+          "code": "688160",
+          "name": "步科股份",
+          "price": 108.8,
+          "changePct": 9.35,
+          "turnover": 484822947,
+          "turnoverRate": 5.02,
+          "marketCap": 9937352013,
+          "mainNet": 51783054,
+          "industry": "自动化设备"
+        },
+        {
+          "code": "688320",
+          "name": "禾川科技",
+          "price": 35.41,
+          "changePct": 7.6,
+          "turnover": 509185202,
+          "turnoverRate": 9.57,
+          "marketCap": 5585222310,
+          "mainNet": -7763719,
+          "industry": "自动化设备"
+        },
+        {
+          "code": "688570",
+          "name": "天玛智控",
+          "price": 14.15,
+          "changePct": 5.68,
+          "turnover": 43889953,
+          "turnoverRate": 0.72,
+          "marketCap": 6126950000,
+          "mainNet": 3864854,
+          "industry": "自动化设备"
+        },
+        {
+          "code": "301510",
+          "name": "固高科技",
+          "price": 29.12,
+          "changePct": 5.39,
+          "turnover": 662437810.08,
+          "turnoverRate": 5.98,
+          "marketCap": 11776794266,
+          "mainNet": -21789610,
+          "industry": "自动化设备"
+        },
+        {
+          "code": "603025",
+          "name": "大豪科技",
+          "price": 14.53,
+          "changePct": 3.93,
+          "turnover": 439613311,
+          "turnoverRate": 2.74,
+          "marketCap": 16224993852,
+          "mainNet": 8530010,
+          "industry": "自动化设备"
+        },
+        {
+          "code": "300278",
+          "name": "华昌达",
+          "price": 4.25,
+          "changePct": 2.91,
+          "turnover": 926891735.86,
+          "turnoverRate": 15.07,
+          "marketCap": 6009017659,
+          "mainNet": -68698422,
+          "industry": "自动化设备"
+        }
+      ],
+      "BK1503": [],
+      "BK1621": [],
+      "BK1592": [],
+      "BK1408": [
+        {
+          "code": "920593",
+          "name": "鼎智科技",
+          "price": 18.36,
+          "changePct": 11.48,
+          "turnover": 290177778.82,
+          "turnoverRate": 10.22,
+          "marketCap": 3492914210,
+          "mainNet": 19049250,
+          "industry": "自动化设备"
+        },
+        {
+          "code": "002979",
+          "name": "雷赛智能",
+          "price": 57.99,
+          "changePct": 10,
+          "turnover": 1672828777.77,
+          "turnoverRate": 13.18,
+          "marketCap": 18329274263,
+          "mainNet": 261427502,
+          "industry": "自动化设备"
+        },
+        {
+          "code": "688836",
+          "name": "宇树科技-W",
+          "price": 762.3,
+          "changePct": 4.01,
+          "turnover": 3470349907,
+          "turnoverRate": 15.17,
+          "marketCap": 308323166382,
+          "mainNet": 353457056,
+          "industry": "自动化设备"
+        },
+        {
+          "code": "688017",
+          "name": "绿的谐波",
+          "price": 302.55,
+          "changePct": 3.26,
+          "turnover": 2831127823,
+          "turnoverRate": 5.14,
+          "marketCap": 55466529319,
+          "mainNet": 143782880,
+          "industry": "自动化设备"
+        }
+      ],
+      "BK1466": [
+        {
+          "code": "002641",
+          "name": "公元股份",
+          "price": 3.53,
+          "changePct": 9.97,
+          "turnover": 41191003.03,
+          "turnoverRate": 1.07,
+          "marketCap": 4338701365,
+          "mainNet": 25012317,
+          "industry": "装修建材"
+        },
+        {
+          "code": "300198",
+          "name": "*ST纳川",
+          "price": 1.42,
+          "changePct": 5.97,
+          "turnover": 33540294.3,
+          "turnoverRate": 2.31,
+          "marketCap": 1464798927,
+          "mainNet": 1226461,
+          "industry": "装修建材"
+        },
+        {
+          "code": "300599",
+          "name": "雄塑科技",
+          "price": 10.08,
+          "changePct": 0.4,
+          "turnover": 29479176,
+          "turnoverRate": 0.92,
+          "marketCap": 3609966195,
+          "mainNet": 134255,
+          "industry": "装修建材"
+        },
+        {
+          "code": "002457",
+          "name": "青龙管业",
+          "price": 10.23,
+          "changePct": -0.29,
+          "turnover": 150991198.56,
+          "turnoverRate": 4.43,
+          "marketCap": 3411569964,
+          "mainNet": 6053537,
+          "industry": "装修建材"
+        }
+      ],
+      "BK1015": []
     },
     "history": [
-      {
-        "date": "2026-11-04",
-        "open": 3605.39,
-        "close": 3686.17,
-        "high": 3686.17,
-        "low": 3590.8,
-        "volume": 599394361,
-        "amplitude": 1.23,
-        "amount": 953265155900,
-        "changePct": 2.163742690058479
-      },
       {
         "date": "2026-11-05",
         "open": 3646.57,
@@ -15890,8 +16110,19 @@
         "low": 3615.52,
         "volume": 442483357,
         "amplitude": 0.91,
-        "amount": 649506500000,
-        "changePct": -0.14
+        "amount": 649506498300,
+        "changePct": -0.1384686958891601
+      },
+      {
+        "date": "2026-12-16",
+        "open": 3608.43,
+        "close": 3624.79,
+        "high": 3638.81,
+        "low": 3606.47,
+        "volume": 380510205,
+        "amplitude": 0.78,
+        "amount": 614133500000,
+        "changePct": -0.08
       }
     ],
     "history90": [
@@ -16882,8 +17113,19 @@
         "low": 3615.52,
         "volume": 442483357,
         "amplitude": 0.91,
-        "amount": 649506500000,
-        "changePct": -0.14
+        "amount": 649506498300,
+        "changePct": -0.1384686958891601
+      },
+      {
+        "date": "2026-12-16",
+        "open": 3608.43,
+        "close": 3624.79,
+        "high": 3638.81,
+        "low": 3606.47,
+        "volume": 380510205,
+        "amplitude": 0.78,
+        "amount": 614133500000,
+        "changePct": -0.08
       }
     ],
     "sentiment": {
@@ -16901,240 +17143,292 @@
       "topBoards": []
     },
     "mainFlow": {
-      "date": "2026-12-15",
-      "mainNet": -8736174080,
-      "smallNet": 10831134720,
-      "mediumNet": -2094960640,
-      "largeNet": -7930331136,
-      "superLargeNet": -805842944
+      "date": "2026-12-16",
+      "mainNet": -6978389760,
+      "smallNet": 11053404160,
+      "mediumNet": -4070985728,
+      "largeNet": -4544012288,
+      "superLargeNet": -2434377472
     },
     "news": [
       {
-        "id": "202612153955879775",
-        "title": "天齐锂业：取得不超7.2亿元股票回购专项贷款承诺函",
-        "digest": "【天齐锂业：取得不超7.2亿元股票回购专项贷款承诺函】天齐锂业(002466.SZ)公告称，公司近日取得中国银行四川省分行出具的《贷款承诺函》，贷款金额不超过7.2亿元，贷款期限3年，贷款用途为A股股票回购，承诺函有效期1年。公司实际使用的…",
-        "time": "2026-12-15 18:35:27",
-        "url": "https://finance.eastmoney.com/a/202612153955879775.html",
+        "id": "202612163956806433",
+        "title": "土地出让金创近四年新高 深圳2026年住宅用地都卖给了谁？",
+        "digest": "【土地出让金创近四年新高 深圳2026年住宅用地都卖给了谁？】尽管房地产市场还在持续调整，但深圳土地市场暖流涌现。2026年全年，深圳共成交11宗涉宅地块，总成交额约385.02亿元，同比增长32.4%，创近四年新高；平均溢价率升至57.3…",
+        "time": "2026-12-16 14:40:27",
+        "url": "https://finance.eastmoney.com/a/202612163956806433.html",
         "category": "公司动态"
       },
       {
-        "id": "202612153955853945",
-        "title": "利尔化学：控股股东转让股份获财政部同意",
-        "digest": "【利尔化学：控股股东转让股份获财政部同意】利尔化学(002258.SZ)公告称，公司控股股东久远集团及一致行动人化材科技近日收到财政部批复，同意其以公开征集方式向华润双鹤分别转让所持公司20%和3.50%股份，转让价格为30.07元/股，转…",
-        "time": "2026-12-15 17:53:40",
-        "url": "https://finance.eastmoney.com/a/202612153955853945.html",
-        "category": "宏观政策"
-      },
-      {
-        "id": "202612153955854189",
-        "title": "2连板中恒电气：股票交易异常波动 宁德时代增资事项有序推进",
-        "digest": "【2连板中恒电气：股票交易异常波动 宁德时代增资事项有序推进】中恒电气(002364.SZ)公告称，经核查，公司控股股东中恒科技投资及其股东与宁德时代于2026年8月14日签署《增资协议》，目前增资相关工作有序推进中，但尚存在不确定性。公司…",
-        "time": "2026-12-15 17:47:33",
-        "url": "https://finance.eastmoney.com/a/202612153955854189.html",
+        "id": "202612163956751397",
+        "title": "“仙股”股价过山车：昨日盘中翻倍 今早大跌",
+        "digest": "【“仙股”股价过山车：昨日盘中翻倍 今早大跌】12月16日，港股“仙股”丰盛控股早盘低开低走，截至午盘报0.455港元/股、跌逾6%，盘中最低下探0.405港元/股，一度跌超16%，成交额仅23万港元。",
+        "time": "2026-12-16 14:29:31",
+        "url": "https://finance.eastmoney.com/a/202612163956751397.html",
         "category": "公司动态"
       },
       {
-        "id": "202612153955830011",
-        "title": "华秦科技：公开发行不超10亿元科技创新债获证监会同意注册批复",
-        "digest": "【华秦科技：公开发行不超10亿元科技创新债获证监会同意注册批复】华秦科技(688281)12月15日公告，公司近日收到中国证监会批复，同意公司向专业投资者公开发行面值总额不超过10亿元科技创新公司债券的注册申请。",
-        "time": "2026-12-15 17:31:00",
-        "url": "https://bond.eastmoney.com/a/202612153955830011.html",
+        "id": "202612163956793260",
+        "title": "高盛：10月6日以来全球科技股市值蒸发约12万亿美元",
+        "digest": "【高盛：10月6日以来全球科技股市值蒸发约12万亿美元】高盛跨资产策略团队近日发布2026年最后一期《GOAL Kickstart》报告。报告显示，自10月6日标普500指数见顶以来，高盛用于衡量“全球投资组合”(本质上是地球上所有可投资资…",
+        "time": "2026-12-16 14:17:57",
+        "url": "https://finance.eastmoney.com/a/202612163956793260.html",
+        "category": "公司动态"
+      },
+      {
+        "id": "202612163956777133",
+        "title": "中信证券：纺织服装板块部分优质个股股息率相较传统红利资产仍具备吸引力",
+        "digest": "【中信证券：纺织服装板块部分优质个股股息率相较传统红利资产仍具备吸引力】中信证券指出，纺服板块受需求与库存周期波动、市值与成交量因素相对较小等因素影响，长期受市场忽视，但近期板块涨幅表现亮眼。中信证券判断低估值、低预期、低持仓下，部分板块龙…",
+        "time": "2026-12-16 13:49:00",
+        "url": "https://finance.eastmoney.com/a/202612163956777133.html",
+        "category": "市场资金"
+      },
+      {
+        "id": "202612163956770649",
+        "title": "AI算力 “定向降准降息” 美股AI个股夜盘上涨 英伟达由跌转升",
+        "digest": "【AI算力 “定向降准降息” 美股AI个股夜盘上涨 英伟达由跌转升】12月16日，人工智能股票在美股夜盘交易中上涨，Anthropic（ANT.US）上涨3.5%；英伟达（NVDA.US）抹去一度达1.4%的跌幅，转为上涨1.5%。",
+        "time": "2026-12-16 13:39:38",
+        "url": "https://finance.eastmoney.com/a/202612163956770649.html",
         "category": "宏观政策"
       },
       {
-        "id": "202612153955827387",
-        "title": "摩尔线程今日大宗交易折价成交39.36万股 成交额1.06亿元",
-        "digest": "【摩尔线程今日大宗交易折价成交39.36万股 成交额1.06亿元】12月15日，摩尔线程大宗交易成交39.36万股，成交额1.06亿元，占当日总成交额的2.96%，成交价270元，较市场收盘价327.86元折价17.65%。",
-        "time": "2026-12-15 17:27:34",
-        "url": "https://finance.eastmoney.com/a/202612153955827387.html",
+        "id": "202612163956768570",
+        "title": "AI基建需求旺盛催化CPO行情，创业板50ETF鹏华涨超2%",
+        "digest": "【AI基建需求旺盛催化CPO行情，创业板50ETF鹏华涨超2%】CPO概念午后冲高，消息面上，源杰科技公告收到大功率激光器芯片订单，金额约17.8亿元（不含税），为11月13日17.44亿元订单后再落大单，两笔均超2025年全年6.01亿元…",
+        "time": "2026-12-16 13:37:51",
+        "url": "https://finance.eastmoney.com/a/202612163956768570.html",
         "category": "市场资金"
       },
       {
-        "id": "202612153955827493",
-        "title": "中重科技今日大宗交易折价成交906万股 成交额7365.78万元",
-        "digest": "【中重科技今日大宗交易折价成交906万股 成交额7365.78万元】12月15日，中重科技大宗交易成交906万股，成交额7365.78万元，占当日总成交额的27.81%，成交价8.13元，较市场收盘价8.93元折价8.96%。",
-        "time": "2026-12-15 17:27:33",
-        "url": "https://finance.eastmoney.com/a/202612153955827493.html",
+        "id": "202612163956768096",
+        "title": "港股医药外包板块涨幅扩大 歌礼制药涨逾15%",
+        "digest": "【港股医药外包板块涨幅扩大 歌礼制药涨逾15%】截至发稿歌礼制药-B(01672.HK)涨逾15%，金斯瑞(01548.HK)涨近8%，康龙化成(03759.HK)、药明合联(02268.HK)涨近7%，药明生物(02269.HK)涨近5%…",
+        "time": "2026-12-16 13:36:16",
+        "url": "https://finance.eastmoney.com/a/202612163956768096.html",
         "category": "市场资金"
+      },
+      {
+        "id": "202612163956763082",
+        "title": "标准、材料、设备三重共振！电池ETF永赢（158019）盘中涨超2.24%，创业板电池ETF永赢（158081）盘中涨超1.69%，冲击三连阳",
+        "digest": "【标准、材料、设备三重共振！电池ETF永赢（158019）盘中涨超2.24%，创业板电池ETF永赢（158081）盘中涨超1.69%，冲击三连阳】今日A股早盘低开高走，电池板块延续近日强势：电池ETF永赢（158019）盘中涨超2.24%，…",
+        "time": "2026-12-16 13:28:45",
+        "url": "https://finance.eastmoney.com/a/202612163956763082.html",
+        "category": "市场资金"
+      },
+      {
+        "id": "202612163956762475",
+        "title": "科创板光芯片大单落地！科创增强ETF永赢（588520）盘中涨超2.5%，聚焦硬科技",
+        "digest": "【科创板光芯片大单落地！科创增强ETF永赢（588520）盘中涨超2.5%，聚焦硬科技】12月16日，光模块CPO板块表现强劲，科创增强ETF永赢（588520）盘中最高涨2.54%，受到关注。A股光模块CPO、端侧AI等概念表现亮眼。截至…",
+        "time": "2026-12-16 13:26:22",
+        "url": "https://finance.eastmoney.com/a/202612163956762475.html",
+        "category": "产业主题"
+      },
+      {
+        "id": "202612163956760366",
+        "title": "端侧AI终端密集落地！科创芯片设计ETF永赢（589420）盘中涨超2.7%，聚焦端侧SoC",
+        "digest": "【端侧AI终端密集落地！科创芯片设计ETF永赢（589420）盘中涨超2.7%，聚焦端侧SoC】12月16日，光模块CPO、端侧AI等板块表现强劲，科创芯片设计ETF永赢（589420）盘中最高涨超2.7%，受到关注。A股光模块CPO、端侧…",
+        "time": "2026-12-16 13:23:59",
+        "url": "https://finance.eastmoney.com/a/202612163956760366.html",
+        "category": "产业主题"
       }
     ],
     "technical": {
-      "ma5": 3635.4060000000004,
-      "ma20": 3602.0910000000003,
-      "ma60": 3696.3763333333327,
+      "ma5": 3633.35,
+      "ma20": 3603.939,
+      "ma60": 3692.3848333333326,
       "high20": 3685.62,
       "low20": 3455.04,
-      "averageTurnover20": 767910452165,
-      "averageTurnover5": 741103377240,
+      "averageTurnover20": 766105542675,
+      "averageTurnover5": 726746669440,
       "aboveMa20": true,
       "aboveMa60": false
     },
     "style": {
-      "largeCap": -0.17,
-      "smallCap": 0.35,
-      "megaCap": -0.63,
-      "growth": 0.28,
-      "spread": -0.52,
+      "largeCap": 0.23,
+      "smallCap": 0.08,
+      "megaCap": 0.09,
+      "growth": 1.54,
+      "spread": 0.15000000000000002,
       "label": "风格均衡"
     },
-    "volumeRatio": 1.7600305038035802,
+    "volumeRatio": 1.6981828188546462,
     "watchPoints": [
-      "上证指数20日均线位于3602.09点，当前收盘在均线上方",
+      "上证指数20日均线位于3603.94点，当前收盘在均线上方",
       "近20个交易日低点3455.04点，可作为短期区间风险参考",
-      "沪深成交额为20日均值的1.76倍，明显放量",
-      "上涨家数占比40.0%，观察次日能否回到50%以上",
-      "沪深300相对中证1000强弱为-0.52个百分点"
+      "沪深成交额为20日均值的1.70倍，明显放量",
+      "上涨家数占比28.4%，观察次日能否回到50%以上",
+      "沪深300相对中证1000强弱为+0.15个百分点"
     ],
     "dataQuality": {
       "breadth": true,
       "limitPools": false,
       "yesterdayLimitUp": false,
-      "sectors": false,
+      "sectors": true,
       "mainFlow": true,
       "news": true
     },
-    "recap": "指数与个股分化。上证指数跌0.14%，深证成指涨0.21%，创业板指涨0.28%，科创50涨0.80%；全市场2049只上涨、3077只下跌、170只平盘。涨跌停生态数据暂不可用，主力资金净流出87.4亿元。风格均衡，沪深300与中证1000日涨幅差-0.52个百分点。领涨行业为半导体设备+3.87%、锂电专用设备+3.62%、空调+3.53%；上证指数收于20日均线上方。",
+    "recap": "指数与个股分化。上证指数跌0.08%，深证成指涨0.49%，创业板指涨1.54%，科创50涨0.35%；全市场1468只上涨、3704只下跌、122只平盘。涨跌停生态数据暂不可用，主力资金净流出69.8亿元。风格均衡，沪深300与中证1000日涨幅差+0.15个百分点。领涨行业为教育运营及其他+4.94%、果蔬加工+3.84%、锂+2.42%，表现靠后的行业包括其他数字媒体、水产养殖；上证指数收于20日均线上方。",
     "sourceName": "腾讯证券 + 东方财富公开行情",
     "sourceUrl": "https://gu.qq.com/",
     "extensionErrors": [
-      "laggingSectors: HTTPError: HTTP Error 502: Bad Gateway",
       "topStocks: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:半导体设备: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:锂电专用设备: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:空调: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:电机Ⅲ: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:纺织鞋类制造: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:电动乘用车: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:辅料: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:燃气Ⅲ: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:稀土: HTTPError: HTTP Error 502: Bad Gateway",
-      "sectorLeaders:分立器件: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:果蔬加工: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:锂: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:通信线缆及配套: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:机器人: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:管材: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:能源金属: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:硅料硅片: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:印制电路板: HTTPError: HTTP Error 502: Bad Gateway",
+      "sectorLeaders:光伏主材: HTTPError: HTTP Error 502: Bad Gateway",
       "limitUp: AttributeError: 'NoneType' object has no attribute 'get'",
       "limitDown: AttributeError: 'NoneType' object has no attribute 'get'",
       "broken: AttributeError: 'NoneType' object has no attribute 'get'",
       "yesterday: AttributeError: 'NoneType' object has no attribute 'get'",
-      "板块成分 锂电专用设备: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1304%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 半导体设备: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1326%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 空调: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1450%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 电机Ⅲ: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1307%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 电机Ⅱ: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1030%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 纺织鞋类制造: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1347%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 辅料: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1348%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
-      "板块成分 电动乘用车: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1519%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa"
+      "板块成分 教育运营及其他: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1556%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 果蔬加工: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1503%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 通信线缆及配套: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1592%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 锂: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1621%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 能源金属: HTTP 502: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1015%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa",
+      "板块成分 横向通用软件: HTTP 502: https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=6&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b%3ABK1448%2Bf%3A%2150&fields=f12%2Cf14%2Cf2%2Cf3%2Cf6%2Cf8%2Cf10%2Cf20%2Cf62%2Cf100 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.26.2</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a pa"
     ],
     "unavailable": false,
     "tradingPlan": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "regime": "防守优先",
       "positionGuide": "10%—35%",
-      "upRatio": 0.38689577039274925,
-      "indexAverage": 0.22166666666666665,
-      "riskLevel": "较高",
+      "upRatio": 0.2772950510011334,
+      "indexAverage": 0.435,
+      "riskLevel": "高",
       "summary": "市场处于弱势放量阶段，先控制回撤，只做最强主线中的前排机会。 近期主线延续性较好，保留原有确认条件并适度提高主线权重。",
       "mainlines": [
         {
+          "name": "教育运营及其他",
+          "changePct": 4.94,
+          "mode": "观察",
+          "leaders": [],
+          "score": 4.74
+        },
+        {
+          "name": "果蔬加工",
+          "changePct": 3.84,
+          "mode": "观察",
+          "leaders": [],
+          "score": 3.84
+        },
+        {
+          "name": "通信线缆及配套",
+          "changePct": 2.36,
+          "mode": "进攻",
+          "leaders": [
+            {
+              "code": "300504",
+              "name": "天邑股份",
+              "changePct": null,
+              "turnover": null,
+              "role": "关注龙头",
+              "entry": "不追高开超过5%；10:00后仍站稳分时均价、板块至少2只红盘，才考虑小仓试错。",
+              "invalidation": "跌破昨收、分时均价或板块转绿，放弃。"
+            },
+            {
+              "code": "301314",
+              "name": "科瑞思",
+              "changePct": null,
+              "turnover": null,
+              "role": "关注前排",
+              "entry": "先等龙头维持强势，再看前排承接；不主动猜板、不接高开秒板。",
+              "invalidation": "龙头炸板或本股跌破分时均价，取消关注。"
+            }
+          ],
+          "score": 2.86
+        },
+        {
           "name": "电机机器人",
-          "changePct": 3.42,
+          "changePct": 2.04,
           "mode": "进攻",
           "leaders": [
             {
-              "code": "002249",
-              "name": "大洋电机",
-              "changePct": null,
-              "turnover": null,
-              "role": "关注龙头",
+              "code": "920593",
+              "name": "鼎智科技",
+              "changePct": 11.48,
+              "turnover": 290177778.82,
+              "role": "龙头候选",
               "entry": "不追高开超过5%；10:00后仍站稳分时均价、板块至少2只红盘，才考虑小仓试错。",
-              "invalidation": "跌破昨收、分时均价或板块转绿，放弃。"
+              "invalidation": "跌破昨收 16.47 元、分时均价或板块转绿，放弃。"
             },
             {
-              "code": "002196",
-              "name": "方正电机",
-              "changePct": null,
-              "turnover": null,
-              "role": "关注前排",
+              "code": "002979",
+              "name": "雷赛智能",
+              "changePct": 10,
+              "turnover": 1672828777.77,
+              "role": "前排",
               "entry": "先等龙头维持强势，再看前排承接；不主动猜板、不接高开秒板。",
               "invalidation": "龙头炸板或本股跌破分时均价，取消关注。"
             },
             {
-              "code": "002823",
-              "name": "凯中精密",
-              "changePct": null,
-              "turnover": null,
-              "role": "关注前排",
+              "code": "688836",
+              "name": "宇树科技-W",
+              "changePct": 4.01,
+              "turnover": 3470349907,
+              "role": "跟风",
               "entry": "只做板块扩散后的低位补涨，不追连续加速，优先观察成交是否持续放大。",
               "invalidation": "龙头转弱、板块红盘少于2只或本股跌破昨收，取消。"
             }
           ],
-          "score": 4.17
+          "score": 2.79
         },
         {
-          "name": "半导体设备",
-          "changePct": 3.87,
-          "mode": "进攻",
-          "leaders": [],
-          "score": 3.87
-        },
-        {
-          "name": "化纤纺织",
-          "changePct": 3,
+          "name": "管材",
+          "changePct": 2,
           "mode": "观察",
           "leaders": [
             {
-              "code": "000949",
-              "name": "新乡化纤",
-              "changePct": null,
-              "turnover": null,
-              "role": "关注龙头",
+              "code": "002641",
+              "name": "公元股份",
+              "changePct": 9.97,
+              "turnover": 41191003.03,
+              "role": "龙头候选",
               "entry": "不追高开超过5%；10:00后仍站稳分时均价、板块至少2只红盘，才考虑小仓试错。",
-              "invalidation": "跌破昨收、分时均价或板块转绿，放弃。"
+              "invalidation": "跌破昨收 3.21 元、分时均价或板块转绿，放弃。"
             },
             {
-              "code": "000420",
-              "name": "吉林化纤",
-              "changePct": null,
-              "turnover": null,
-              "role": "关注前排",
+              "code": "300198",
+              "name": "*ST纳川",
+              "changePct": 5.97,
+              "turnover": 33540294.3,
+              "role": "前排",
               "entry": "先等龙头维持强势，再看前排承接；不主动猜板、不接高开秒板。",
               "invalidation": "龙头炸板或本股跌破分时均价，取消关注。"
             },
             {
-              "code": "300877",
-              "name": "金春股份",
-              "changePct": null,
-              "turnover": null,
-              "role": "关注前排",
+              "code": "300599",
+              "name": "雄塑科技",
+              "changePct": 0.4,
+              "turnover": 29479176,
+              "role": "跟风",
               "entry": "只做板块扩散后的低位补涨，不追连续加速，优先观察成交是否持续放大。",
               "invalidation": "龙头转弱、板块红盘少于2只或本股跌破昨收，取消。"
             }
           ],
-          "score": 3.75
-        },
-        {
-          "name": "锂电专用设备",
-          "changePct": 3.62,
-          "mode": "观察",
-          "leaders": [],
-          "score": 3.62
-        },
-        {
-          "name": "空调",
-          "changePct": 3.53,
-          "mode": "观察",
-          "leaders": [],
-          "score": 3.53
+          "score": 2.75
         }
       ],
       "entryConditions": [
-        "上证指数不跌破今日低点 3615.52 点，且10:00后上涨家数回到2500只以上，才考虑小仓试错。",
+        "上证指数不跌破今日低点 3606.47 点，且10:00后上涨家数回到2500只以上，才考虑小仓试错。",
         "只在涨幅居前且成交额靠前的主线中选1—2只，高开超过5%的股票不追。",
         "板块内至少2只个股保持红盘，龙头站稳分时均价后再确认。"
       ],
       "invalidConditions": [
-        "上证指数跌破今日低点 3615.52 点并继续放量。",
+        "上证指数跌破今日低点 3606.47 点并继续放量。",
         "上涨家数少于1800只，下跌家数继续扩大到3500只以上。",
         "候选龙头上半场跌破昨收，且板块由红转绿。"
       ],
-      "avoidSectors": [],
+      "avoidSectors": [
+        "其他数字媒体",
+        "水产养殖",
+        "火电设备",
+        "餐饮"
+      ],
       "framework": [
         "市场环境：指数趋势、成交额、市场广度与大小盘风格",
         "情绪周期：涨停跌停、炸板率、连板高度与昨日涨停溢价",
@@ -17144,12 +17438,12 @@
         "历史校验：用下一交易日结果验证方向与主线，并动态调整后续权重"
       ],
       "disclaimer": "仅按公开行情生成条件式复盘，不构成投资建议；盘中数据会变化。",
-      "positionAnchor": 3627.56,
+      "positionAnchor": 3624.79,
       "learningApplied": {
-        "samples": 27,
-        "planAccuracy": 0.5185185185185185,
-        "mainlineHitRate": 0.7,
-        "mainlineSamples": 40,
+        "samples": 28,
+        "planAccuracy": 0.5357142857142857,
+        "mainlineHitRate": 0.7142857142857143,
+        "mainlineSamples": 42,
         "sectorAdjustments": {
           "教育运营及其他": -0.2,
           "其他数字媒体": 0.3,
@@ -17161,6 +17455,58 @@
       }
     },
     "recommendationHistory": [
+      {
+        "recommendationDate": "2026-12-15",
+        "validationDate": "2026-12-16",
+        "recommendedRegime": "防守优先",
+        "positionGuide": "10%—35%",
+        "planCorrect": true,
+        "actualIndexAverage": 0.435,
+        "actualUpRatio": 0.2772950510011334,
+        "mainlineHitRate": 1,
+        "mainlineResults": [
+          {
+            "name": "电机机器人",
+            "matchedSector": "机器人",
+            "actualChangePct": 2.04,
+            "evaluated": true,
+            "hit": true
+          },
+          {
+            "name": "半导体设备",
+            "matchedSector": null,
+            "actualChangePct": null,
+            "evaluated": false,
+            "hit": false
+          },
+          {
+            "name": "化纤纺织",
+            "matchedSector": null,
+            "actualChangePct": null,
+            "evaluated": false,
+            "hit": false
+          },
+          {
+            "name": "锂电专用设备",
+            "matchedSector": "锂",
+            "actualChangePct": 2.42,
+            "evaluated": true,
+            "hit": true
+          },
+          {
+            "name": "空调",
+            "matchedSector": null,
+            "actualChangePct": null,
+            "evaluated": false,
+            "hit": false
+          }
+        ],
+        "avoidedResults": [],
+        "score": 100,
+        "lessons": [
+          "电机机器人、锂电专用设备获得次日承接，保留其板块强度与成交额要求。"
+        ]
+      },
       {
         "recommendationDate": "2026-12-11",
         "validationDate": "2026-12-15",
@@ -18680,10 +19026,10 @@
       }
     ],
     "learningSummary": {
-      "samples": 27,
-      "planAccuracy": 0.5185185185185185,
-      "mainlineHitRate": 0.7,
-      "mainlineSamples": 40,
+      "samples": 28,
+      "planAccuracy": 0.5357142857142857,
+      "mainlineHitRate": 0.7142857142857143,
+      "mainlineSamples": 42,
       "sectorAdjustments": {
         "教育运营及其他": -0.2,
         "其他数字媒体": 0.3,
