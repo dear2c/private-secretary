@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T21:52:57.395Z",
+  "updatedAt": "2026-12-17T18:33:47.901Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 28,
-    "planAccuracy": 0.5357142857142857,
-    "mainlineHitRate": 0.7142857142857143,
-    "mainlineSamples": 42,
+    "samples": 29,
+    "planAccuracy": 0.5517241379310345,
+    "mainlineHitRate": 0.7045454545454546,
+    "mainlineSamples": 44,
     "sectorAdjustments": {
-      "教育运营及其他": -0.2,
+      "教育运营及其他": -0.3,
       "其他数字媒体": 0.3,
       "院线": 0.19999999999999996,
       "视频媒体": 0.6,
@@ -16,6 +16,76 @@
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-16",
+      "validationDate": "2026-12-17",
+      "recommendedRegime": "防守优先",
+      "positionGuide": "10%—35%",
+      "planCorrect": true,
+      "actualIndexAverage": 0.006666666666666664,
+      "actualUpRatio": 0.48819641170915956,
+      "mainlineHitRate": 0.5,
+      "mainlineResults": [
+        {
+          "name": "教育运营及其他",
+          "matchedSector": "教育运营及其他",
+          "actualChangePct": -4.4,
+          "evaluated": true,
+          "hit": false
+        },
+        {
+          "name": "果蔬加工",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "通信线缆及配套",
+          "matchedSector": null,
+          "actualChangePct": 9.96,
+          "evaluated": true,
+          "hit": true
+        },
+        {
+          "name": "锂",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "电机机器人",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        }
+      ],
+      "avoidedResults": [
+        {
+          "name": "其他数字媒体",
+          "actualChangePct": null
+        },
+        {
+          "name": "火电设备",
+          "actualChangePct": null
+        },
+        {
+          "name": "水产养殖",
+          "actualChangePct": null
+        },
+        {
+          "name": "餐饮",
+          "actualChangePct": null
+        }
+      ],
+      "score": 75,
+      "lessons": [
+        "教育运营及其他未延续，降低同方向主线的排序权重。",
+        "通信线缆及配套获得次日承接，保留其板块强度与成交额要求。"
+      ]
+    },
     {
       "recommendationDate": "2026-12-15",
       "validationDate": "2026-12-16",
