@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T16:03:31.259Z",
+  "updatedAt": "2026-12-21T21:46:36.809Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 29,
-    "planAccuracy": 0.5517241379310345,
-    "mainlineHitRate": 0.7045454545454546,
-    "mainlineSamples": 44,
+    "samples": 30,
+    "planAccuracy": 0.5666666666666667,
+    "mainlineHitRate": 0.723404255319149,
+    "mainlineSamples": 47,
     "sectorAdjustments": {
       "教育运营及其他": -0.3,
       "其他数字媒体": 0.3,
@@ -16,6 +16,75 @@
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-17",
+      "validationDate": "2026-12-21",
+      "recommendedRegime": "震荡确认",
+      "positionGuide": "30%—60%",
+      "planCorrect": true,
+      "actualIndexAverage": 0.5466666666666666,
+      "actualUpRatio": 0.8373015873015873,
+      "mainlineHitRate": 1,
+      "mainlineResults": [
+        {
+          "name": "其他医疗服务",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "横向通用软件",
+          "matchedSector": "横向通用软件",
+          "actualChangePct": 10.06,
+          "evaluated": true,
+          "hit": true
+        },
+        {
+          "name": "诊断服务",
+          "matchedSector": "诊断服务",
+          "actualChangePct": 5.82,
+          "evaluated": true,
+          "hit": true
+        },
+        {
+          "name": "其他通信设备",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "品牌消费电子",
+          "matchedSector": null,
+          "actualChangePct": 10.03,
+          "evaluated": true,
+          "hit": true
+        }
+      ],
+      "avoidedResults": [
+        {
+          "name": "教育运营及其他",
+          "actualChangePct": null
+        },
+        {
+          "name": "火电设备",
+          "actualChangePct": null
+        },
+        {
+          "name": "园林工程",
+          "actualChangePct": null
+        },
+        {
+          "name": "其他饰品",
+          "actualChangePct": null
+        }
+      ],
+      "score": 100,
+      "lessons": [
+        "横向通用软件、诊断服务、品牌消费电子获得次日承接，保留其板块强度与成交额要求。"
+      ]
+    },
     {
       "recommendationDate": "2026-12-16",
       "validationDate": "2026-12-17",
