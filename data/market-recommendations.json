@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2026-12-21T21:46:36.809Z",
+  "updatedAt": "2026-12-22T19:58:40.021Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 30,
-    "planAccuracy": 0.5666666666666667,
-    "mainlineHitRate": 0.723404255319149,
-    "mainlineSamples": 47,
+    "samples": 31,
+    "planAccuracy": 0.5483870967741935,
+    "mainlineHitRate": 0.7291666666666666,
+    "mainlineSamples": 48,
     "sectorAdjustments": {
+      "横向通用软件": 0.6,
       "教育运营及其他": -0.3,
       "其他数字媒体": 0.3,
       "院线": 0.19999999999999996,
@@ -16,6 +17,77 @@
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-21",
+      "validationDate": "2026-12-22",
+      "recommendedRegime": "积极试错",
+      "positionGuide": "50%—70%",
+      "planCorrect": false,
+      "actualIndexAverage": -2.0766666666666667,
+      "actualUpRatio": 0.20030234315948603,
+      "mainlineHitRate": 1,
+      "mainlineResults": [
+        {
+          "name": "横向通用软件",
+          "matchedSector": null,
+          "actualChangePct": 9.72,
+          "evaluated": true,
+          "hit": true
+        },
+        {
+          "name": "软件开发",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "视频媒体",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "影视动漫制作",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "医疗研发外包",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        }
+      ],
+      "avoidedResults": [
+        {
+          "name": "综合电商",
+          "actualChangePct": 1.77
+        },
+        {
+          "name": "火电设备",
+          "actualChangePct": null
+        },
+        {
+          "name": "涂料",
+          "actualChangePct": null
+        },
+        {
+          "name": "黄金",
+          "actualChangePct": null
+        }
+      ],
+      "score": 50,
+      "lessons": [
+        "市场方向与“积极试错”不一致，次日先降低仓位，不以盘前判断替代开盘确认。",
+        "横向通用软件获得次日承接，保留其板块强度与成交额要求。",
+        "回避方向“综合电商”次日上涨，后续不机械回避，需同时核对量价和板块扩散。"
+      ]
+    },
     {
       "recommendationDate": "2026-12-17",
       "validationDate": "2026-12-21",
