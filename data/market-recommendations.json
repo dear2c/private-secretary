@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T19:58:40.021Z",
+  "updatedAt": "2026-12-23T19:39:53.305Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 31,
-    "planAccuracy": 0.5483870967741935,
-    "mainlineHitRate": 0.7291666666666666,
-    "mainlineSamples": 48,
+    "samples": 32,
+    "planAccuracy": 0.5625,
+    "mainlineHitRate": 0.74,
+    "mainlineSamples": 50,
     "sectorAdjustments": {
       "横向通用软件": 0.6,
       "教育运营及其他": -0.3,
@@ -17,6 +17,75 @@
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-22",
+      "validationDate": "2026-12-23",
+      "recommendedRegime": "防守优先",
+      "positionGuide": "10%—35%",
+      "planCorrect": true,
+      "actualIndexAverage": -1.7566666666666666,
+      "actualUpRatio": 0.1349206349206349,
+      "mainlineHitRate": 1,
+      "mainlineResults": [
+        {
+          "name": "房产租赁经纪",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "零食",
+          "matchedSector": null,
+          "actualChangePct": 5.92,
+          "evaluated": true,
+          "hit": true
+        },
+        {
+          "name": "稀土",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "休闲食品",
+          "matchedSector": null,
+          "actualChangePct": 5.92,
+          "evaluated": true,
+          "hit": true
+        },
+        {
+          "name": "钼",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        }
+      ],
+      "avoidedResults": [
+        {
+          "name": "通信线缆及配套",
+          "actualChangePct": null
+        },
+        {
+          "name": "通信网络设备及器件",
+          "actualChangePct": null
+        },
+        {
+          "name": "印制电路板",
+          "actualChangePct": null
+        },
+        {
+          "name": "半导体设备",
+          "actualChangePct": null
+        }
+      ],
+      "score": 100,
+      "lessons": [
+        "零食、休闲食品获得次日承接，保留其板块强度与成交额要求。"
+      ]
+    },
     {
       "recommendationDate": "2026-12-21",
       "validationDate": "2026-12-22",
