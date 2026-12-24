@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T19:39:53.305Z",
+  "updatedAt": "2026-12-24T19:37:16.762Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 32,
-    "planAccuracy": 0.5625,
+    "samples": 33,
+    "planAccuracy": 0.5454545454545454,
     "mainlineHitRate": 0.74,
     "mainlineSamples": 50,
     "sectorAdjustments": {
@@ -17,6 +17,76 @@
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-23",
+      "validationDate": "2026-12-24",
+      "recommendedRegime": "防守优先",
+      "positionGuide": "10%—35%",
+      "planCorrect": false,
+      "actualIndexAverage": 0.5883333333333334,
+      "actualUpRatio": 0.5190926275992439,
+      "mainlineHitRate": null,
+      "mainlineResults": [
+        {
+          "name": "水产养殖",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "橡胶助剂",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "餐饮",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "银行防守",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "渔业",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        }
+      ],
+      "avoidedResults": [
+        {
+          "name": "其他养殖",
+          "actualChangePct": null
+        },
+        {
+          "name": "通信线缆及配套",
+          "actualChangePct": null
+        },
+        {
+          "name": "火电设备",
+          "actualChangePct": null
+        },
+        {
+          "name": "疫苗",
+          "actualChangePct": null
+        }
+      ],
+      "score": 25,
+      "lessons": [
+        "市场方向与“防守优先”不一致，次日先降低仓位，不以盘前判断替代开盘确认。",
+        "次日板块匹配数据不足，本条建议仅验证市场方向，不据此大幅修改模型。"
+      ]
+    },
     {
       "recommendationDate": "2026-12-22",
       "validationDate": "2026-12-23",
