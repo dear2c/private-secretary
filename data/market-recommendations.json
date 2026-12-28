@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T17:03:50.749Z",
+  "updatedAt": "2026-12-28T23:27:39.242Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 33,
-    "planAccuracy": 0.5454545454545454,
+    "samples": 34,
+    "planAccuracy": 0.5588235294117647,
     "mainlineHitRate": 0.74,
     "mainlineSamples": 50,
     "sectorAdjustments": {
@@ -17,6 +17,22 @@
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-24",
+      "validationDate": "2026-12-28",
+      "recommendedRegime": "震荡确认",
+      "positionGuide": "30%—60%",
+      "planCorrect": true,
+      "actualIndexAverage": -0.445,
+      "actualUpRatio": 0.363567649281935,
+      "mainlineHitRate": null,
+      "mainlineResults": [],
+      "avoidedResults": [],
+      "score": 75,
+      "lessons": [
+        "次日板块匹配数据不足，本条建议仅验证市场方向，不据此大幅修改模型。"
+      ]
+    },
     {
       "recommendationDate": "2026-12-23",
       "validationDate": "2026-12-24",
