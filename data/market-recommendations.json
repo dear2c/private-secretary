@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T23:45:48.931Z",
+  "updatedAt": "2026-12-31T20:38:39.596Z",
   "retentionDays": 260,
   "learningSummary": {
-    "samples": 36,
-    "planAccuracy": 0.5555555555555556,
+    "samples": 37,
+    "planAccuracy": 0.5405405405405406,
     "mainlineHitRate": 0.74,
     "mainlineSamples": 50,
     "sectorAdjustments": {
@@ -17,6 +17,76 @@
     "adjustmentLabel": "提高主线权重"
   },
   "history": [
+    {
+      "recommendationDate": "2026-12-30",
+      "validationDate": "2026-12-31",
+      "recommendedRegime": "防守优先",
+      "positionGuide": "10%—35%",
+      "planCorrect": false,
+      "actualIndexAverage": 1.4416666666666667,
+      "actualUpRatio": 0.8466767371601208,
+      "mainlineHitRate": null,
+      "mainlineResults": [
+        {
+          "name": "钼",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "钨",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "化纤纺织",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "长材",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        },
+        {
+          "name": "电池化学品",
+          "matchedSector": null,
+          "actualChangePct": null,
+          "evaluated": false,
+          "hit": false
+        }
+      ],
+      "avoidedResults": [
+        {
+          "name": "其他养殖",
+          "actualChangePct": null
+        },
+        {
+          "name": "房产租赁经纪",
+          "actualChangePct": null
+        },
+        {
+          "name": "机床工具",
+          "actualChangePct": null
+        },
+        {
+          "name": "水产养殖",
+          "actualChangePct": null
+        }
+      ],
+      "score": 25,
+      "lessons": [
+        "市场方向与“防守优先”不一致，次日先降低仓位，不以盘前判断替代开盘确认。",
+        "次日板块匹配数据不足，本条建议仅验证市场方向，不据此大幅修改模型。"
+      ]
+    },
     {
       "recommendationDate": "2026-12-29",
       "validationDate": "2026-12-30",
