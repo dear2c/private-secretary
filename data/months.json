@@ -147,7 +147,7 @@
     "month": "2026-07",
     "label": "2026年7月",
     "file": "data/monthly/2026-07.xlsx",
-    "count": 51,
+    "count": 50,
     "cityFiles": {
       "shijiazhuang": {
         "label": "石家庄",
@@ -172,7 +172,7 @@
       "langfang": {
         "label": "廊坊",
         "file": "data/monthly/2026-07-langfang.xlsx",
-        "count": 2
+        "count": 1
       },
       "hengshui": {
         "label": "衡水",
